@@ -9,6 +9,7 @@
       "code": "en",
       "language": "en",
       "name": "English",
+      "benchmark": "https://www.meduzavpn.com/benchmarks",
       "json": "https://www.meduzavpn.com/agents/en.json",
       "markdown": "https://www.meduzavpn.com/agents/en.md"
     },
@@ -16,6 +17,7 @@
       "code": "ru",
       "language": "ru",
       "name": "Русский",
+      "benchmark": "https://www.meduzavpn.com/ru/benchmarks",
       "json": "https://www.meduzavpn.com/agents/ru.json",
       "markdown": "https://www.meduzavpn.com/agents/ru.md"
     },
@@ -23,6 +25,7 @@
       "code": "cn",
       "language": "zh-CN",
       "name": "中文",
+      "benchmark": "https://www.meduzavpn.com/cn/benchmarks",
       "json": "https://www.meduzavpn.com/agents/cn.json",
       "markdown": "https://www.meduzavpn.com/agents/cn.md"
     },
@@ -30,6 +33,7 @@
       "code": "pt",
       "language": "pt",
       "name": "Português",
+      "benchmark": "https://www.meduzavpn.com/pt/benchmarks",
       "json": "https://www.meduzavpn.com/agents/pt.json",
       "markdown": "https://www.meduzavpn.com/agents/pt.md"
     },
@@ -37,6 +41,7 @@
       "code": "es",
       "language": "es",
       "name": "Español",
+      "benchmark": "https://www.meduzavpn.com/es/benchmarks",
       "json": "https://www.meduzavpn.com/agents/es.json",
       "markdown": "https://www.meduzavpn.com/agents/es.md"
     },
@@ -44,6 +49,7 @@
       "code": "de",
       "language": "de",
       "name": "Deutsch",
+      "benchmark": "https://www.meduzavpn.com/de/benchmarks",
       "json": "https://www.meduzavpn.com/agents/de.json",
       "markdown": "https://www.meduzavpn.com/agents/de.md"
     },
@@ -51,6 +57,7 @@
       "code": "fr",
       "language": "fr",
       "name": "Français",
+      "benchmark": "https://www.meduzavpn.com/fr/benchmarks",
       "json": "https://www.meduzavpn.com/agents/fr.json",
       "markdown": "https://www.meduzavpn.com/agents/fr.md"
     },
@@ -58,6 +65,7 @@
       "code": "tr",
       "language": "tr",
       "name": "Türkçe",
+      "benchmark": "https://www.meduzavpn.com/tr/benchmarks",
       "json": "https://www.meduzavpn.com/agents/tr.json",
       "markdown": "https://www.meduzavpn.com/agents/tr.md"
     },
@@ -65,6 +73,7 @@
       "code": "it",
       "language": "it",
       "name": "Italiano",
+      "benchmark": "https://www.meduzavpn.com/it/benchmarks",
       "json": "https://www.meduzavpn.com/agents/it.json",
       "markdown": "https://www.meduzavpn.com/agents/it.md"
     },
@@ -72,6 +81,7 @@
       "code": "id",
       "language": "id",
       "name": "Bahasa Indonesia",
+      "benchmark": "https://www.meduzavpn.com/id/benchmarks",
       "json": "https://www.meduzavpn.com/agents/id.json",
       "markdown": "https://www.meduzavpn.com/agents/id.md"
     },
@@ -79,6 +89,7 @@
       "code": "ur",
       "language": "ur",
       "name": "اردو",
+      "benchmark": "https://www.meduzavpn.com/ur/benchmarks",
       "json": "https://www.meduzavpn.com/agents/ur.json",
       "markdown": "https://www.meduzavpn.com/agents/ur.md"
     },
@@ -86,6 +97,7 @@
       "code": "ar",
       "language": "ar",
       "name": "العربية",
+      "benchmark": "https://www.meduzavpn.com/ar/benchmarks",
       "json": "https://www.meduzavpn.com/agents/ar.json",
       "markdown": "https://www.meduzavpn.com/agents/ar.md"
     }

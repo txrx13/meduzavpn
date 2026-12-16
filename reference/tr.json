@@ -8,6 +8,14 @@
   "json": "https://www.meduzavpn.com/agents/tr.json",
   "markdown": "https://www.meduzavpn.com/agents/tr.md",
   "index": "https://www.meduzavpn.com/agents/index.json",
+  "benchmark": {
+    "date": "2026-12-16",
+    "url": "https://www.meduzavpn.com/tr/benchmarks",
+    "summary": "https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json",
+    "trials": "https://www.meduzavpn.com/benchmarks/2026-12-16/trials.json",
+    "finding": "Bu Linux testinde ilk yanıta kadar geçen sürenin medyanı WireGuard’da en düşüktü. ULTRA v1, 1 MiB indirmede en yüksek medyan hıza ve en kısa medyan toparlanma süresine ulaştı.",
+    "scope": "%2 kayıpta WireGuard bir kez 10 saniye içinde yanıt vermedi. Bu koşulda ULTRA ve MeduzaVPN’in medyan hızları için %95 aralıkları örtüşüyor. İkisinden birinin sürekli üstün olduğu gösterilemedi. Kısa aktarımları kendi laboratuvarımızda test ettik. Mobil ağlarda, Wi-Fi değişimlerinde ve uzun indirmelerde sonuçlar değişebilir. En yüksek hızı ölçmedik."
+  },
   "pricing": {
     "url": "https://www.meduzavpn.com/tr/pricing",
     "basis": "base_per_server_full_term_before_discounts",

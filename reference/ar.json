@@ -8,6 +8,14 @@
   "json": "https://www.meduzavpn.com/agents/ar.json",
   "markdown": "https://www.meduzavpn.com/agents/ar.md",
   "index": "https://www.meduzavpn.com/agents/index.json",
+  "benchmark": {
+    "date": "2026-12-16",
+    "url": "https://www.meduzavpn.com/ar/benchmarks",
+    "summary": "https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json",
+    "trials": "https://www.meduzavpn.com/benchmarks/2026-12-16/trials.json",
+    "finding": "في اختبار Linux هذا سجّل WireGuard أقصر وقت وسيط لأول استجابة. وحقّق ULTRA v1 أعلى سرعة وسيطة لتنزيل 1 MiB وأقصر وقت وسيط للتعافي.",
+    "scope": "عند فقدان 2٪ من الحزم تجاوز WireGuard مهلة 10 ثوانٍ مرة واحدة. تتداخل فترتا الثقة بنسبة 95٪ لتقدير وسيط السرعة في ULTRA وMeduzaVPN عند هذا المستوى، لذا لم يثبت تفوق ثابت لأحدهما على الآخر. أجرينا هذا الاختبار في مختبرنا باستخدام عمليات نقل قصيرة. قد تختلف النتائج على شبكات الهاتف أو عند تبديل شبكة Wi-Fi أو أثناء التنزيلات الطويلة. لم نقس السرعة القصوى."
+  },
   "pricing": {
     "url": "https://www.meduzavpn.com/ar/pricing",
     "basis": "base_per_server_full_term_before_discounts",

@@ -8,6 +8,14 @@
   "json": "https://www.meduzavpn.com/agents/ru.json",
   "markdown": "https://www.meduzavpn.com/agents/ru.md",
   "index": "https://www.meduzavpn.com/agents/index.json",
+  "benchmark": {
+    "date": "2026-12-16",
+    "url": "https://www.meduzavpn.com/ru/benchmarks",
+    "summary": "https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json",
+    "trials": "https://www.meduzavpn.com/benchmarks/2026-12-16/trials.json",
+    "finding": "На этом Linux-стенде WireGuard быстрее всех получил первый ответ по медиане. У ULTRA v1 была самая высокая медианная скорость загрузки 1 МиБ и самое короткое медианное время восстановления.",
+    "scope": "При потерях 2% WireGuard один раз не ответил за 10 с. У ULTRA и MeduzaVPN пересекаются 95%-е интервалы оценок медианной скорости. Устойчивое преимущество при 2% потерь между ними не установлено. Это собственный лабораторный тест коротких передач. В мобильной сети, при смене Wi-Fi и долгих загрузках результаты могут отличаться. Пиковую скорость не измеряли."
+  },
   "pricing": {
     "url": "https://www.meduzavpn.com/ru/pricing",
     "basis": "base_per_server_full_term_before_discounts",

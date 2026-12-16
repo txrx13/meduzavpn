@@ -2,6 +2,10 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/cn.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [协议对比](https://www.meduzavpn.com/cn/benchmarks)
+
+在本次 Linux 测试中，WireGuard 的首次响应时间中位数最短。ULTRA v1 下载 1 MiB 数据的速度中位数最高，恢复时间中位数最短。 丢包率为 2% 时，WireGuard 有一次未在 10 秒内响应。此时 ULTRA 和 MeduzaVPN 下载速度中位数的 95% 区间重叠，尚不能确定两者中哪一个具有稳定优势。 这是我们对短时传输的实验室测试。移动网络、切换 Wi-Fi 和长时间下载的结果可能不同。本测试未测量峰值速度。 [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)
+
 ## [PERSONAL](https://www.meduzavpn.com/cn/personal)
 
 在普通 VPN 中，数十甚至数百名陌生人共用同一台服务器与 IP 地址。选择 PERSONAL，我们会为您的服务自动部署带独立 IP 的专属服务器——最高 400 Mbps、支持 13 种协议并可在账户中全面掌控。

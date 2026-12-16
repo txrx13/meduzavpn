@@ -1,5 +1,7 @@
 # MeduzaVPN · 2026-12-16
 
+[Protocol comparison in 12 languages](../benchmarks/2026-12-16/) · [All measured trials](../benchmarks/2026-12-16/trials.json)
+
 [JSON index](index.json) · [Field definitions, platform checks and evidence](DATA_DICTIONARY.md) · [Live catalogue](https://www.meduzavpn.com/agents/index.json)
 
 | Language | Guide | JSON |

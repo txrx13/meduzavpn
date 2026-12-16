@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "publisher": "IPFB LLC",
+  "scope": "First-party single-host Linux lab. Short TCP transfers only. No device, cellular, peak speed or network switch claims.",
+  "client_source": "cf5430d5e6604493a08e7167b9336ecb389f1282",
+  "profile_source": "659c59efd892f1e851dec223009d4266c303d5f9",
+  "kernel": "Linux 6.8.0-149-generic x86_64",
+  "linux_tcp_congestion_control": "BBR (Linux sockets only)",
+  "go": "1.26.11",
+  "gomaxprocs": 3,
+  "modes": {
+    "ultra": "Native Linux TUN, ULTRA/1, OpenSSH 9.2, matching relay, app source 1.2.95+382",
+    "med": "MeduzaVPN v3 profile, CLI parser, amneziawg-go v3.1.20260828 on both ends",
+    "wg": "Linux kernel WireGuard 1.0.0 on both ends"
+  },
+  "design": {
+    "rounds": 30,
+    "seed": 20261216,
+    "order": "Python random.Random(seed).sample loss levels [0,0.5,2] without replacement each round, then modes [ultra,med,wg] per level. Sequential. TCP metrics flushed in both namespaces before each trial. Loss draws independent, not seeded.",
+    "one_way_added_delay_ms": 10,
+    "each_direction_rate_mbps": 100,
+    "loss_pct_each_direction": [
+      0,
+      0.5,
+      2
+    ],
+    "netem_queue_packets": 2000,
+    "mtu": 1280,
+    "download_bytes": 1048576,
+    "client_egress_blackout_target_ms": 500,
+    "deadlines_s": [
+      10,
+      15,
+      8
+    ],
+    "pilots_excluded": 9
+  },
+  "definitions": {
+    "connect_ms": "Client creation, tunnel and route setup through first TCP echo. Server already running. Includes lab harness overhead.",
+    "download_mbps": "Verified 1 MiB per request-to-last-byte interval on same TCP stream, decimal Mbps.",
+    "gap_ms": "Time from installing 100% client egress loss to restoration, including control overhead.",
+    "recovery_ms": "After egress restoration until both one-byte probes echoed on same TCP stream. First sent during gap, second immediately after. Includes retransmission delay.",
+    "quantiles": "Successful observations per stage. Median, inclusive interpolated quartiles and nearest-rank p95. Median_ci95 is a descriptive within-cell bootstrap percentile interval (5000 draws, seed 16122026). It does not capture systematic or between-host uncertainty. Missing stages are null. Order is within a loss block."
+  },
+  "samples_url": "https://www.meduzavpn.com/benchmarks/2026-12-16/trials.json",
+  "groups": [
+    {
+      "mode": "ultra",
+      "name": "ULTRA v1",
+      "loss_pct": 0,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          325.47,
+          328.37
+        ],
+        "median": 326.77,
+        "q1": 325.035,
+        "q3": 329.06,
+        "p95": 332.86
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          49.4955,
+          49.6065
+        ],
+        "median": 49.5465,
+        "q1": 49.4065,
+        "q3": 49.6308,
+        "p95": 49.784
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          391.155,
+          394.89
+        ],
+        "median": 393.49,
+        "q1": 390.32,
+        "q3": 396.5475,
+        "p95": 399.98
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          504.01,
+          504.375
+        ],
+        "median": 504.165,
+        "q1": 503.985,
+        "q3": 504.485,
+        "p95": 505.41
+      }
+    },
+    {
+      "mode": "med",
+      "name": "MeduzaVPN",
+      "loss_pct": 0,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          85.555,
+          88.2
+        ],
+        "median": 86.75,
+        "q1": 85.23,
+        "q3": 88.4275,
+        "p95": 91.7
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          43.753,
+          43.823
+        ],
+        "median": 43.806,
+        "q1": 43.7022,
+        "q3": 43.8745,
+        "p95": 43.96
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          499.15,
+          502.715
+        ],
+        "median": 500.595,
+        "q1": 498.23,
+        "q3": 503.0,
+        "p95": 504.69
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          504.07,
+          504.35
+        ],
+        "median": 504.17,
+        "q1": 504.0325,
+        "q3": 504.5425,
+        "p95": 504.89
+      }
+    },
+    {
+      "mode": "wg",
+      "name": "WireGuard",
+      "loss_pct": 0,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          81.03,
+          82.26
+        ],
+        "median": 81.365,
+        "q1": 80.8075,
+        "q3": 83.015,
+        "p95": 87.35
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          44.367,
+          44.49
+        ],
+        "median": 44.4445,
+        "q1": 44.2673,
+        "q3": 44.5218,
+        "p95": 44.602
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          496.55,
+          500.47
+        ],
+        "median": 498.07,
+        "q1": 496.22,
+        "q3": 500.9275,
+        "p95": 502.3
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          503.98,
+          504.125
+        ],
+        "median": 504.01,
+        "q1": 503.95,
+        "q3": 504.19,
+        "p95": 505.2
+      }
+    },
+    {
+      "mode": "ultra",
+      "name": "ULTRA v1",
+      "loss_pct": 0.5,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          326.045,
+          328.71
+        ],
+        "median": 327.04,
+        "q1": 325.71,
+        "q3": 329.005,
+        "p95": 355.9
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          46.4065,
+          49.5495
+        ],
+        "median": 48.8035,
+        "q1": 45.4045,
+        "q3": 49.6067,
+        "p95": 49.743
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          356.0,
+          388.335
+        ],
+        "median": 372.84,
+        "q1": 350.845,
+        "q3": 393.2775,
+        "p95": 397.9
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          503.975,
+          504.165
+        ],
+        "median": 504.02,
+        "q1": 503.9425,
+        "q3": 504.205,
+        "p95": 504.41
+      }
+    },
+    {
+      "mode": "med",
+      "name": "MeduzaVPN",
+      "loss_pct": 0.5,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          85.525,
+          87.46
+        ],
+        "median": 86.8,
+        "q1": 84.94,
+        "q3": 87.8975,
+        "p95": 5190.97
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          41.0745,
+          43.5835
+        ],
+        "median": 42.109,
+        "q1": 40.8765,
+        "q3": 43.6913,
+        "p95": 43.947
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          498.695,
+          501.975
+        ],
+        "median": 500.08,
+        "q1": 497.5775,
+        "q3": 502.745,
+        "p95": 504.52
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          504.005,
+          504.255
+        ],
+        "median": 504.08,
+        "q1": 503.9675,
+        "q3": 504.425,
+        "p95": 505.05
+      }
+    },
+    {
+      "mode": "wg",
+      "name": "WireGuard",
+      "loss_pct": 0.5,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          81.225,
+          82.22
+        ],
+        "median": 81.57,
+        "q1": 80.825,
+        "q3": 83.0,
+        "p95": 1095.2
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          38.2175,
+          40.182
+        ],
+        "median": 39.276,
+        "q1": 36.418,
+        "q3": 40.7338,
+        "p95": 44.408
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          496.855,
+          499.41
+        ],
+        "median": 497.545,
+        "q1": 496.185,
+        "q3": 500.7075,
+        "p95": 502.52
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          503.925,
+          504.22
+        ],
+        "median": 504.07,
+        "q1": 503.9125,
+        "q3": 504.28,
+        "p95": 505.09
+      }
+    },
+    {
+      "mode": "ultra",
+      "name": "ULTRA v1",
+      "loss_pct": 2,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          334.58,
+          377.81
+        ],
+        "median": 347.88,
+        "q1": 330.03,
+        "q3": 478.3925,
+        "p95": 604.71
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          40.5105,
+          44.331
+        ],
+        "median": 41.9695,
+        "q1": 39.354,
+        "q3": 45.3645,
+        "p95": 49.255
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          286.34,
+          345.28
+        ],
+        "median": 311.065,
+        "q1": 281.0425,
+        "q3": 352.695,
+        "p95": 458.61
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          504.04,
+          504.295
+        ],
+        "median": 504.15,
+        "q1": 504.01,
+        "q3": 504.435,
+        "p95": 504.88
+      }
+    },
+    {
+      "mode": "med",
+      "name": "MeduzaVPN",
+      "loss_pct": 2,
+      "attempts": 30,
+      "completed": 30,
+      "failures": {},
+      "connect_ms": {
+        "n": 30,
+        "median_ci95": [
+          85.885,
+          88.63
+        ],
+        "median": 87.04,
+        "q1": 85.6,
+        "q3": 89.5175,
+        "p95": 1069.08
+      },
+      "download_mbps": {
+        "n": 30,
+        "median_ci95": [
+          38.6975,
+          41.9735
+        ],
+        "median": 40.6095,
+        "q1": 37.2617,
+        "q3": 42.4532,
+        "p95": 43.636
+      },
+      "recovery_ms": {
+        "n": 30,
+        "median_ci95": [
+          498.05,
+          500.68
+        ],
+        "median": 499.565,
+        "q1": 497.555,
+        "q3": 501.195,
+        "p95": 503.78
+      },
+      "gap_ms": {
+        "n": 30,
+        "median_ci95": [
+          503.995,
+          504.34
+        ],
+        "median": 504.13,
+        "q1": 503.9625,
+        "q3": 504.78,
+        "p95": 505.04
+      }
+    },
+    {
+      "mode": "wg",
+      "name": "WireGuard",
+      "loss_pct": 2,
+      "attempts": 30,
+      "completed": 29,
+      "failures": {
+        "connect:TimeoutError": 1
+      },
+      "connect_ms": {
+        "n": 29,
+        "median_ci95": [
+          81.37,
+          84.94
+        ],
+        "median": 83.03,
+        "q1": 81.24,
+        "q3": 85.92,
+        "p95": 1100.47
+      },
+      "download_mbps": {
+        "n": 29,
+        "median_ci95": [
+          33.587,
+          35.841
+        ],
+        "median": 35.273,
+        "q1": 31.492,
+        "q3": 35.963,
+        "p95": 38.834
+      },
+      "recovery_ms": {
+        "n": 29,
+        "median_ci95": [
+          495.61,
+          498.16
+        ],
+        "median": 496.9,
+        "q1": 494.13,
+        "q3": 499.27,
+        "p95": 501.2
+      },
+      "gap_ms": {
+        "n": 29,
+        "median_ci95": [
+          503.98,
+          504.36
+        ],
+        "median": 504.11,
+        "q1": 503.94,
+        "q3": 504.55,
+        "p95": 505.11
+      }
+    }
+  ],
+  "samples_sha256": "e205bcc612aa33613ad00de5d7e80c0a0be17497ffee561a0161b1154f4c43f2"
+}
