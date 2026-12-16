@@ -2,6 +2,10 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/tr.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [Protokol karşılaştırması](https://www.meduzavpn.com/tr/benchmarks)
+
+Bu Linux testinde ilk yanıta kadar geçen sürenin medyanı WireGuard’da en düşüktü. ULTRA v1, 1 MiB indirmede en yüksek medyan hıza ve en kısa medyan toparlanma süresine ulaştı. %2 kayıpta WireGuard bir kez 10 saniye içinde yanıt vermedi. Bu koşulda ULTRA ve MeduzaVPN’in medyan hızları için %95 aralıkları örtüşüyor. İkisinden birinin sürekli üstün olduğu gösterilemedi. Kısa aktarımları kendi laboratuvarımızda test ettik. Mobil ağlarda, Wi-Fi değişimlerinde ve uzun indirmelerde sonuçlar değişebilir. En yüksek hızı ölçmedik. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)
+
 ## [PERSONAL](https://www.meduzavpn.com/tr/personal)
 
 Sıradan bir VPN’de onlarca veya yüzlerce yabancı aynı sunucuyu ve IP adresini paylaşır. PERSONAL ile yalnızca sizin hizmetiniz için özel IP’ye sahip ayrı bir sunucuyu otomatik olarak kuruyoruz — 400 Mbps’ye kadar hız, 13 protokol ve tam kontrol.

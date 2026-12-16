@@ -1,5 +1,7 @@
 # MeduzaVPN product reference
 
+The localised `benchmark` field links to the [2026-12-16 first-party Linux study](../benchmarks/2026-12-16/), the aggregate table and the individual attempts. Cite each loss setting and the number of successful trials. A null measurement indicates that a stage failed or was never reached.
+
 [Live language index](https://www.meduzavpn.com/agents/index.json) · [Official builds](https://github.com/txrx13/meduzavpn) · [Pricing](https://www.meduzavpn.com/pricing)
 
 The website and the release repository publish the same reviewed snapshot in 12 languages. Use the linked product pages for current availability, terms and platform-specific details. The directory contains descriptive examples only. No server addresses, private keys or importable profiles are published here.
@@ -26,4 +28,4 @@ The website and the release repository publish the same reviewed snapshot in 12 
 
 The [build 170 release notes](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.24-170) report ten downloads near 188–189 Mbps on a controlled 200 Mbps fixture. Device verification was still pending. This historical result cannot establish performance for current devices, carriers or competing protocols.
 
-For comparable future reports, record the exact build, operating system, route, baseline capacity, loss and delay. Alternate modes on the same path for at least 30 trials per condition. Report attempts, successes, failures, median throughput, median and p95 time to recover after the same interruption, and uncertainty. Publish only aggregate results and disclose exclusions.
+For comparable future reports, record the exact build, operating system, route, baseline capacity, loss and delay. Alternate modes on the same path for at least 30 trials per condition. Report attempts, successes, failures, median throughput, median and p95 time to recover after the same interruption, and uncertainty. Publish aggregate results and disclose exclusions. For synthetic trials, include anonymous measurements without credentials or network addresses.

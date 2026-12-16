@@ -8,6 +8,14 @@
   "json": "https://www.meduzavpn.com/agents/id.json",
   "markdown": "https://www.meduzavpn.com/agents/id.md",
   "index": "https://www.meduzavpn.com/agents/index.json",
+  "benchmark": {
+    "date": "2026-12-16",
+    "url": "https://www.meduzavpn.com/id/benchmarks",
+    "summary": "https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json",
+    "trials": "https://www.meduzavpn.com/benchmarks/2026-12-16/trials.json",
+    "finding": "Dalam pengujian Linux ini, WireGuard mencatat median waktu respons pertama paling singkat. ULTRA v1 mencatat median kecepatan unduhan 1 MiB tertinggi dan median waktu pemulihan paling singkat.",
+    "scope": "Pada kehilangan 2%, satu percobaan WireGuard melampaui batas 10 detik. Interval 95% untuk median kecepatan ULTRA dan MeduzaVPN tumpang tindih pada kondisi ini. Keunggulan yang konsisten di antara keduanya belum terbukti. Uji internal di laboratorium ini menggunakan transfer singkat. Hasil dapat berbeda pada jaringan seluler, saat berpindah Wi-Fi, dan pada unduhan panjang. Kecepatan puncak tidak diukur."
+  },
   "pricing": {
     "url": "https://www.meduzavpn.com/id/pricing",
     "basis": "base_per_server_full_term_before_discounts",

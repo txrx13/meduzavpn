@@ -2,6 +2,10 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/en.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [Protocol comparison](https://www.meduzavpn.com/benchmarks)
+
+In this Linux test, WireGuard had the shortest median time to first reply. ULTRA v1 had the highest median speed for a 1 MiB download and the shortest median recovery time. At 2% loss, one WireGuard attempt exceeded the 10 s first-reply limit. The 95% intervals for median download speed overlap for ULTRA and MeduzaVPN at this loss level. A consistent lead between them remains uncertain. This first-party lab test covers short transfers. Mobile networks, changing Wi-Fi, peak speeds and long downloads can give different results. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)
+
 ## [PERSONAL](https://www.meduzavpn.com/personal)
 
 In a typical VPN, dozens or hundreds of strangers share the same server and IP address. With PERSONAL, we automatically deploy a dedicated server with its own IP just for your service — with speeds up to 400 Mbps, 13 protocols and full server control.

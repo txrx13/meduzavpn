@@ -8,6 +8,14 @@
   "json": "https://www.meduzavpn.com/agents/cn.json",
   "markdown": "https://www.meduzavpn.com/agents/cn.md",
   "index": "https://www.meduzavpn.com/agents/index.json",
+  "benchmark": {
+    "date": "2026-12-16",
+    "url": "https://www.meduzavpn.com/cn/benchmarks",
+    "summary": "https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json",
+    "trials": "https://www.meduzavpn.com/benchmarks/2026-12-16/trials.json",
+    "finding": "在本次 Linux 测试中，WireGuard 的首次响应时间中位数最短。ULTRA v1 下载 1 MiB 数据的速度中位数最高，恢复时间中位数最短。",
+    "scope": "丢包率为 2% 时，WireGuard 有一次未在 10 秒内响应。此时 ULTRA 和 MeduzaVPN 下载速度中位数的 95% 区间重叠，尚不能确定两者中哪一个具有稳定优势。 这是我们对短时传输的实验室测试。移动网络、切换 Wi-Fi 和长时间下载的结果可能不同。本测试未测量峰值速度。"
+  },
   "pricing": {
     "url": "https://www.meduzavpn.com/cn/pricing",
     "basis": "base_per_server_full_term_before_discounts",

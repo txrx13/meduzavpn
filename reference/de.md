@@ -2,6 +2,10 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/de.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [Protokollvergleich](https://www.meduzavpn.com/de/benchmarks)
+
+Im Linux-Test hatte WireGuard die kürzeste mediane Zeit bis zur ersten Antwort. ULTRA v1 erreichte beim Download von 1 MiB die höchste mediane Datenrate und die kürzeste mediane Erholungszeit. Bei 2 % Verlust überschritt WireGuard einmal die Frist von 10 s. Die 95-%-Intervalle für den medianen Durchsatz von ULTRA und MeduzaVPN überlappen sich hier. Ein dauerhafter Vorteil gegenüber dem jeweils anderen ist damit nicht belegt. Eigener Labortest mit kurzen Übertragungen. Mobilfunk, WLAN-Wechsel und lange Downloads können andere Ergebnisse liefern. Die Spitzengeschwindigkeit wurde nicht gemessen. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)
+
 ## [PERSONAL](https://www.meduzavpn.com/de/personal)
 
 Bei einem herkömmlichen VPN teilen sich Dutzende oder Hunderte Fremde denselben Server und dieselbe IP-Adresse. Mit PERSONAL stellen wir automatisch einen eigenen Server mit eigener IP nur für Ihren Dienst bereit — mit bis zu 400 Mbit/s, 13 Protokollen und voller Kontrolle.

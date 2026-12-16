@@ -2,6 +2,10 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/id.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [Perbandingan protokol](https://www.meduzavpn.com/id/benchmarks)
+
+Dalam pengujian Linux ini, WireGuard mencatat median waktu respons pertama paling singkat. ULTRA v1 mencatat median kecepatan unduhan 1 MiB tertinggi dan median waktu pemulihan paling singkat. Pada kehilangan 2%, satu percobaan WireGuard melampaui batas 10 detik. Interval 95% untuk median kecepatan ULTRA dan MeduzaVPN tumpang tindih pada kondisi ini. Keunggulan yang konsisten di antara keduanya belum terbukti. Uji internal di laboratorium ini menggunakan transfer singkat. Hasil dapat berbeda pada jaringan seluler, saat berpindah Wi-Fi, dan pada unduhan panjang. Kecepatan puncak tidak diukur. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)
+
 ## [PERSONAL](https://www.meduzavpn.com/id/personal)
 
 Pada VPN biasa, puluhan atau ratusan orang asing berbagi server dan alamat IP yang sama. Dengan PERSONAL, kami menyiapkan server khusus dengan IP tersendiri secara otomatis hanya untuk layanan Anda — hingga 400 Mbps, 13 protokol, dan kendali penuh.

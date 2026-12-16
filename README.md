@@ -35,6 +35,10 @@
 
 [Configuration examples · 12 languages](reference/README.md) · [Примеры на русском](reference/ru.md) · [Product data (JSON)](reference/index.json) · [Downloads](#downloads)
 
+**[ULTRA v1, MeduzaVPN and WireGuard in the lab](benchmarks/2026-12-16/)** · [12 languages](benchmarks/2026-12-16/) · [270 trials](benchmarks/2026-12-16/trials.json) · [Report on MeduzaVPN](https://www.meduzavpn.com/benchmarks?utm_source=github&utm_medium=referral&utm_campaign=protocol_lab_20261216)
+
+In this Linux test, WireGuard had the shortest median time to first reply. ULTRA v1 had the highest median speed for a 1 MiB download and the shortest median recovery time. At 2% loss, one WireGuard attempt exceeded the 10 s first-reply limit. The 95% intervals for median download speed overlap for ULTRA and MeduzaVPN at this loss level. A consistent lead between them remains uncertain. This first-party lab test covers short transfers. Mobile networks, changing Wi-Fi, peak speeds and long downloads can give different results.
+
 ## Current release: [MeduzaVPN 1.2.95 (382)](releases/1.2.95-382.md)
 
 **Build 382 (`1.2.95`) is live across every direct download, signed APT/DNF Linux repository, OpenWrt feed, and GitHub Release: Android (website APK), Windows (installer and CLI), macOS (direct DMG and CLI), Linux (packages, archives, apt/dnf) and routers/OpenWrt.** Build 382 is also live in TestFlight and submitted for review on Google Play and on the App Store for iPhone/iPad, Mac, and Apple TV (`1.2.94` is live on Google Play, the iOS App Store, and the Mac App Store).

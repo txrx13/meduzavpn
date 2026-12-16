@@ -8,6 +8,14 @@
   "json": "https://www.meduzavpn.com/agents/fr.json",
   "markdown": "https://www.meduzavpn.com/agents/fr.md",
   "index": "https://www.meduzavpn.com/agents/index.json",
+  "benchmark": {
+    "date": "2026-12-16",
+    "url": "https://www.meduzavpn.com/fr/benchmarks",
+    "summary": "https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json",
+    "trials": "https://www.meduzavpn.com/benchmarks/2026-12-16/trials.json",
+    "finding": "Dans ce test sous Linux, WireGuard a obtenu le délai médian le plus court avant la première réponse. ULTRA v1 a affiché le débit médian le plus élevé pour 1 Mio et le temps médian de reprise le plus court.",
+    "scope": "À 2 % de perte, WireGuard a dépassé une fois le délai de 10 s. Les intervalles à 95 % des débits médians d’ULTRA et de MeduzaVPN se chevauchent à ce niveau. Un avantage durable de l’un sur l’autre reste incertain. Test interne en laboratoire sur des transferts courts. Les résultats peuvent varier sur mobile, en changeant de Wi-Fi ou lors de longs téléchargements. Le débit de pointe n’a pas été mesuré."
+  },
   "pricing": {
     "url": "https://www.meduzavpn.com/fr/pricing",
     "basis": "base_per_server_full_term_before_discounts",

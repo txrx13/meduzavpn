@@ -1,0 +1,45 @@
+# Protocol comparison · ULTRA v1 / MeduzaVPN / WireGuard
+
+IPFB LLC · Linux · 2026-12-16 · [Protocol comparison](https://www.meduzavpn.com/benchmarks) · [JSON](summary.json) · [Trials](trials.json)
+
+In this Linux test, WireGuard had the shortest median time to first reply. ULTRA v1 had the highest median speed for a 1 MiB download and the shortest median recovery time.
+
+At 2% loss, one WireGuard attempt exceeded the 10 s first-reply limit. The 95% intervals for median download speed overlap for ULTRA and MeduzaVPN at this loss level. A consistent lead between them remains uncertain. This first-party lab test covers short transfers. Mobile networks, changing Wi-Fi, peak speeds and long downloads can give different results.
+
+Values are medians for successful stages. Brackets show the middle 50% of download rates. Recovery also shows p95. Deadlines were 10, 15 and 8 seconds respectively.
+
+## Packet loss 0%
+
+| Mode | Completed | First reply (ms) | Download (Mbps) | Recovery (ms, p50 / p95) |
+|---|---:|---:|---:|---:|
+| ULTRA v1 | 30/30 | 326.77 | 49.55 [49.41–49.63] | 393.49 / 399.98 |
+| MeduzaVPN | 30/30 | 86.75 | 43.81 [43.70–43.87] | 500.60 / 504.69 |
+| WireGuard | 30/30 | 81.37 | 44.44 [44.27–44.52] | 498.07 / 502.30 |
+
+## Packet loss 0.5%
+
+| Mode | Completed | First reply (ms) | Download (Mbps) | Recovery (ms, p50 / p95) |
+|---|---:|---:|---:|---:|
+| ULTRA v1 | 30/30 | 327.04 | 48.80 [45.40–49.61] | 372.84 / 397.90 |
+| MeduzaVPN | 30/30 | 86.80 | 42.11 [40.88–43.69] | 500.08 / 504.52 |
+| WireGuard | 30/30 | 81.57 | 39.28 [36.42–40.73] | 497.55 / 502.52 |
+
+## Packet loss 2%
+
+| Mode | Completed | First reply (ms) | Download (Mbps) | Recovery (ms, p50 / p95) |
+|---|---:|---:|---:|---:|
+| ULTRA v1 | 30/30 | 347.88 | 41.97 [39.35–45.36] | 311.07 / 458.61 |
+| MeduzaVPN | 30/30 | 87.04 | 40.61 [37.26–42.45] | 499.57 / 503.78 |
+| WireGuard | 29/30 | 83.03 | 35.27 [31.49–35.96] | 496.90 / 501.20 |
+
+## Method
+
+On a single Linux host we tested each mode 30 times per loss level in random order. The path added 10 ms each way, with a 100 Mbps cap and independent packet loss in both directions.
+
+First reply includes starting a fresh tunnel and receiving a TCP echo. Download measures a verified 1 MiB transfer on that stream. Recovery starts when outbound traffic resumes after a 500 ms interruption and ends when both probes return on the same stream.
+
+Linux 6.8.0-149 · BBR · MTU 1280 · Go 1.26.11
+
+- ULTRA/1 · 1.2.95+382 · OpenSSH 9.2
+- MeduzaVPN v3 · amneziawg-go 3.1.20260828
+- WireGuard · Linux 1.0.0
