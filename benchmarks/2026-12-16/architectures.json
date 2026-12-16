@@ -1,0 +1,184 @@
+{
+  "publisher": "IPFB LLC",
+  "date": "2026-12-16",
+  "version": "1.2.95+382",
+  "scope": "Static archive and ELF header checks only. No installation, boot, network or firmware tests.",
+  "packages": [
+    {
+      "archive": "meduzavpn-linux-amd64.tar.gz",
+      "url": "https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/cli/meduzavpn-1.2.95-382-linux-amd64.tar.gz",
+      "sha256": "224f83ae5558b3ef3e775c4a4b48ffbf988c609f614b377e56b985b33a321502",
+      "bytes": 17938120,
+      "elf": [
+        {
+          "file": "meduzavpn-1.2.95-382-linux-amd64/bin/meduzavpn",
+          "bytes": 7627054,
+          "bits": 64,
+          "byte_order": "little",
+          "e_machine": 62,
+          "architecture": "amd64"
+        },
+        {
+          "file": "meduzavpn-1.2.95-382-linux-amd64/bin/meduzavpnd",
+          "bytes": 42373422,
+          "bits": 64,
+          "byte_order": "little",
+          "e_machine": 62,
+          "architecture": "amd64"
+        }
+      ]
+    },
+    {
+      "archive": "meduzavpn-linux-arm64.tar.gz",
+      "url": "https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/cli/meduzavpn-1.2.95-382-linux-arm64.tar.gz",
+      "sha256": "d34436f244a75aac9ee98190ce0ec2b0c590eeb6b5b6b46e31e25d0a6a10a1e6",
+      "bytes": 16286309,
+      "elf": [
+        {
+          "file": "meduzavpn-1.2.95-382-linux-arm64/bin/meduzavpn",
+          "bytes": 7143726,
+          "bits": 64,
+          "byte_order": "little",
+          "e_machine": 183,
+          "architecture": "arm64"
+        },
+        {
+          "file": "meduzavpn-1.2.95-382-linux-arm64/bin/meduzavpnd",
+          "bytes": 39911726,
+          "bits": 64,
+          "byte_order": "little",
+          "e_machine": 183,
+          "architecture": "arm64"
+        }
+      ]
+    },
+    {
+      "archive": "routers/meduzavpn-router-mips.tar.gz",
+      "url": "https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/routers/meduzavpn-router-mips.tar.gz",
+      "sha256": "62fa4c097aa7381db26efff4c9bdca9bca6da4e726dbbbf613b3c87d4438be2e",
+      "bytes": 19928867,
+      "elf": [
+        {
+          "file": "meduzavpn",
+          "bytes": 7602369,
+          "bits": 32,
+          "byte_order": "big",
+          "e_machine": 8,
+          "architecture": "mips"
+        },
+        {
+          "file": "meduzavpnd",
+          "bytes": 40435905,
+          "bits": 32,
+          "byte_order": "big",
+          "e_machine": 8,
+          "architecture": "mips"
+        },
+        {
+          "file": "meduzavpnd-lite",
+          "bytes": 13041857,
+          "bits": 32,
+          "byte_order": "big",
+          "e_machine": 8,
+          "architecture": "mips"
+        }
+      ]
+    },
+    {
+      "archive": "routers/meduzavpn-router-mipsle.tar.gz",
+      "url": "https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/routers/meduzavpn-router-mipsle.tar.gz",
+      "sha256": "6babc5cb576bdf4ded376a0743141d904eb7fb120fd0c5eb8568687fd98496e4",
+      "bytes": 19571055,
+      "elf": [
+        {
+          "file": "meduzavpn",
+          "bytes": 7602369,
+          "bits": 32,
+          "byte_order": "little",
+          "e_machine": 8,
+          "architecture": "mipsle"
+        },
+        {
+          "file": "meduzavpnd",
+          "bytes": 40435905,
+          "bits": 32,
+          "byte_order": "little",
+          "e_machine": 8,
+          "architecture": "mipsle"
+        },
+        {
+          "file": "meduzavpnd-lite",
+          "bytes": 13041857,
+          "bits": 32,
+          "byte_order": "little",
+          "e_machine": 8,
+          "architecture": "mipsle"
+        }
+      ]
+    },
+    {
+      "archive": "routers/meduzavpn-router-arm.tar.gz",
+      "url": "https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/routers/meduzavpn-router-arm.tar.gz",
+      "sha256": "48f94a24953da08c7a1e6d8960f66d033643af8b5b6c454fe8d8dfa2cc12587e",
+      "bytes": 20461977,
+      "elf": [
+        {
+          "file": "meduzavpn",
+          "bytes": 6750370,
+          "bits": 32,
+          "byte_order": "little",
+          "e_machine": 40,
+          "architecture": "arm"
+        },
+        {
+          "file": "meduzavpnd",
+          "bytes": 35389602,
+          "bits": 32,
+          "byte_order": "little",
+          "e_machine": 40,
+          "architecture": "arm"
+        },
+        {
+          "file": "meduzavpnd-lite",
+          "bytes": 11403426,
+          "bits": 32,
+          "byte_order": "little",
+          "e_machine": 40,
+          "architecture": "arm"
+        }
+      ]
+    },
+    {
+      "archive": "routers/meduzavpn-router-arm64.tar.gz",
+      "url": "https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/routers/meduzavpn-router-arm64.tar.gz",
+      "sha256": "a8e2e29e286866fecafd760e974f46fd5da60632cb6e12c39e751b499be24424",
+      "bytes": 19670118,
+      "elf": [
+        {
+          "file": "meduzavpn",
+          "bytes": 6422690,
+          "bits": 64,
+          "byte_order": "little",
+          "e_machine": 183,
+          "architecture": "arm64"
+        },
+        {
+          "file": "meduzavpnd",
+          "bytes": 35389602,
+          "bits": 64,
+          "byte_order": "little",
+          "e_machine": 183,
+          "architecture": "arm64"
+        },
+        {
+          "file": "meduzavpnd-lite",
+          "bytes": 11337890,
+          "bits": 64,
+          "byte_order": "little",
+          "e_machine": 183,
+          "architecture": "arm64"
+        }
+      ]
+    }
+  ]
+}

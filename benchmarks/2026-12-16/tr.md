@@ -43,3 +43,5 @@ Linux 6.8.0-149 · BBR · MTU 1280 · Go 1.26.11
 - ULTRA/1 · 1.2.95+382 · OpenSSH 9.2
 - MeduzaVPN v3 · amneziawg-go 3.1.20260828
 - WireGuard · Linux 1.0.0
+
+[Kesinti sonrası toparlanma · CSV](thresholds.csv) · [Linux · ARM · MIPS · x86-64 · JSON](architectures.json)
