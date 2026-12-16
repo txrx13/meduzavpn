@@ -2,6 +2,30 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/cn.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [如何为办公系统保留一个专用 IP？](https://www.meduzavpn.com/cn/personal#work-ip)
+
+使用 MeduzaVPN PERSONAL 时，管理员可以将托管 VPN 服务器的专用公网 IP 加入白名单。您无需自行维护 Linux。请先确认工作流量实际使用的出口 IP。将服务器迁移到其他国家后，IP 会改变，需要更新白名单。
+
+## [如何让两个网站同时看到不同国家的 IP？](https://www.meduzavpn.com/cn/split-tunneling#two-countries)
+
+在 MeduzaVPN ULTRA 中连接德国，将工作域名的流量经荷兰出口发送，其余流量默认走德国。两个节点都必须处于启用状态。本地网站可通过 Direct 直连，无需第三台服务器。将具体规则排在前面，保存后重新连接。
+
+## [如何与家人共享 VPN 而无需提供密码？](https://www.meduzavpn.com/cn/sharing#guest-access)
+
+为一台 MeduzaVPN 服务器发送一次性邀请。家人须在 24 小时内用自己的账号接受。撤销后，访客的 ULTRA 设备将在几分钟内断开。如果访客保存了使用共享密钥的配置，请更改服务器 IP 使其失效，并更新 IP 白名单。
+
+## [我的路由器适合哪个 OpenWrt 软件包？](https://www.meduzavpn.com/cn/devices/router#openwrt)
+
+对于使用 opkg 的 OpenWrt 24.10，请核对目标平台和软件包架构。下方大小包含支持 ULTRA 的完整版 MeduzaVPN 客户端和 LuCI 面板。依赖项和升级还需额外空间。Lite 版不支持 ULTRA。
+
+**OpenWrt 24.10 · 1.2.95-r382 · LuCI** · [来源](https://www.meduzavpn.com/download/openwrt/Packages) · 2026-12-16
+
+- x86/64 · x86_64 · 安装后大小 42.9 MiB
+- mediatek/filogic · aarch64_cortex-a53 · 安装后大小 40.0 MiB
+- ramips/mt7621 · mipsel_24kc · 安装后大小 46.0 MiB
+
+无图形界面的 Linux 可使用 CLI。Apple TV 有独立的 tvOS 应用。 [Linux CLI](https://www.meduzavpn.com/cn/devices/linux) · [Apple TV](https://www.meduzavpn.com/cn/devices/apple-tv)
+
 ## [协议对比](https://www.meduzavpn.com/cn/benchmarks)
 
 在本次 Linux 测试中，WireGuard 的首次响应时间中位数最短。ULTRA v1 下载 1 MiB 数据的速度中位数最高，恢复时间中位数最短。 丢包率为 2% 时，WireGuard 有一次未在 10 秒内响应。此时 ULTRA 和 MeduzaVPN 下载速度中位数的 95% 区间重叠，尚不能确定两者中哪一个具有稳定优势。 这是我们对短时传输的实验室测试。移动网络、切换 Wi-Fi 和长时间下载的结果可能不同。本测试未测量峰值速度。 [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)

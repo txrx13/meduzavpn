@@ -23,6 +23,80 @@
     "key": "months",
     "note": "السعر الأساسي لكامل المدة قبل الخصومات. تحقّق من العروض والتوافر عند الطلب."
   },
+  "practical_answers": [
+    {
+      "id": "ip",
+      "question": "كيف أستخدم عنوان IP واحدًا للعمل؟",
+      "answer": "مع MeduzaVPN PERSONAL تستطيع شركتك إضافة عنوان IP العام المخصص لخادم VPN المُدار إلى قائمة السماح. لا تحتاج إلى إدارة Linux بنفسك. تحقّق من عنوان الخروج لمسار العمل أولًا. عند نقل الخادم إلى بلد آخر يتغير العنوان، لذا حدّث قائمة السماح.",
+      "url": "https://www.meduzavpn.com/ar/personal#work-ip"
+    },
+    {
+      "id": "routes",
+      "question": "كيف أفتح موقعين من بلدين مختلفين في الوقت نفسه؟",
+      "answer": "اتصل بألمانيا في MeduzaVPN ULTRA ووجّه نطاق العمل عبر هولندا. اجعل ألمانيا المخرج الافتراضي. يجب أن يكون الموقعان نشطين. يمكن فتح موقع محلي عبر Direct خارج VPN دون خادم ثالث. ضع القواعد المحددة أولًا ثم احفظ وأعد الاتصال.",
+      "url": "https://www.meduzavpn.com/ar/split-tunneling#two-countries"
+    },
+    {
+      "id": "guest",
+      "question": "كيف أشارك VPN مع أسرتي دون إعطائهم كلمة المرور؟",
+      "answer": "أرسل دعوة صالحة لمرة واحدة لخادم MeduzaVPN واحد. يقبلها فرد الأسرة من حسابه خلال 24 ساعة. عند إلغاء الوصول تنقطع أجهزته التي تستخدم ULTRA خلال دقائق. لإبطال ملف محفوظ بمفتاح مشترك، غيّر عنوان IP للخادم وحدّث قوائم السماح.",
+      "url": "https://www.meduzavpn.com/ar/sharing#guest-access"
+    },
+    {
+      "id": "router",
+      "question": "أي حزمة OpenWrt تناسب جهاز التوجيه لديّ؟",
+      "answer": "في OpenWrt 24.10 مع opkg، طابق المنصة المستهدفة ومعمارية الحزمة. يشمل الحجم عميل MeduzaVPN الكامل مع ULTRA ولوحة LuCI. اترك مساحة إضافية للتبعيات والتحديثات. لا يدعم إصدار Lite بروتوكول ULTRA.",
+      "url": "https://www.meduzavpn.com/ar/devices/router#openwrt"
+    }
+  ],
+  "openwrt": {
+    "version": "1.2.95-r382",
+    "checked": "2026-12-16",
+    "firmware": "24.10",
+    "format": "ipk",
+    "source": "https://www.meduzavpn.com/download/openwrt/Packages",
+    "luci": {
+      "filename": "luci-app-meduzavpn.ipk",
+      "arch": "all",
+      "installed_bytes": 81920,
+      "download_bytes": 23908,
+      "sha256": "6beba310db071df2e7619ff8a4bf90e98b116dd66e3f99ff39f6fceb475f1de5"
+    },
+    "targets": [
+      {
+        "filename": "meduzavpn-x86-64.ipk",
+        "arch": "x86_64",
+        "installed_bytes": 44840960,
+        "download_bytes": 16949290,
+        "sha256": "77e17b54b3cbe0f31d69e9cd05b213d007c6ab36de8ecb2690f1fb8f8d9da0cd",
+        "target": "x86/64",
+        "with_luci_bytes": 44922880
+      },
+      {
+        "filename": "meduzavpn-mediatek-filogic.ipk",
+        "arch": "aarch64_cortex-a53",
+        "installed_bytes": 41850880,
+        "download_bytes": 15294214,
+        "sha256": "f1f243d64605cfc1dc5594e06e1423235e98ac3533a990c47b96a57908f467fc",
+        "target": "mediatek/filogic",
+        "with_luci_bytes": 41932800
+      },
+      {
+        "filename": "meduzavpn-ramips-mt7621.ipk",
+        "arch": "mipsel_24kc",
+        "installed_bytes": 48076800,
+        "download_bytes": 15184555,
+        "sha256": "817327c9ca027dd3bb076bb53f1befacec230118e714d70ad3bd902dd9c7c8cd",
+        "target": "ramips/mt7621",
+        "with_luci_bytes": 48158720
+      }
+    ]
+  },
+  "clients": {
+    "summary": "استخدم CLI على Linux دون واجهة رسومية. يتوفر تطبيق tvOS مستقل لجهاز Apple TV.",
+    "linux_cli": "https://www.meduzavpn.com/ar/devices/linux",
+    "apple_tv": "https://www.meduzavpn.com/ar/devices/apple-tv"
+  },
   "locations": "https://www.meduzavpn.com/ar/servers",
   "downloads": "https://www.meduzavpn.com/ar/download",
   "plans": [

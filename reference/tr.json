@@ -23,6 +23,80 @@
     "key": "months",
     "note": "Tüm dönem için indirimsiz temel fiyat. Güncel teklifleri ve uygunluğu sipariş sırasında kontrol edin."
   },
+  "practical_answers": [
+    {
+      "id": "ip",
+      "question": "İş için tek bir IP adresini nasıl kullanırım?",
+      "answer": "MeduzaVPN PERSONAL ile şirketiniz yönetilen VPN sunucusunun özel genel IP adresini izin listesine ekleyebilir. Linux yönetimiyle uğraşmazsınız. Önce iş trafiğinin çıkış IP adresini kontrol edin. Sunucuyu başka bir ülkeye taşırsanız IP değişir ve listeyi güncellemeniz gerekir.",
+      "url": "https://www.meduzavpn.com/tr/personal#work-ip"
+    },
+    {
+      "id": "routes",
+      "question": "İki siteye aynı anda farklı ülkelerden nasıl bağlanırım?",
+      "answer": "MeduzaVPN ULTRA ile Almanya’ya bağlanın ve iş alan adını Hollanda üzerinden yönlendirin. Varsayılan çıkış Almanya olsun. İki konum da etkin olmalı. Yerel bir site üçüncü sunucu olmadan Direct ile VPN dışında kalabilir. Özel kuralları üste alın, kaydedin ve yeniden bağlanın.",
+      "url": "https://www.meduzavpn.com/tr/split-tunneling#two-countries"
+    },
+    {
+      "id": "guest",
+      "question": "Şifremi vermeden ailemle VPN’i nasıl paylaşırım?",
+      "answer": "Bir MeduzaVPN sunucusu için tek kullanımlık davet gönderin. Yakınınız daveti 24 saat içinde kendi hesabından kabul eder. Erişimi iptal edince ULTRA cihazlarının bağlantısı birkaç dakika içinde kesilir. Ortak anahtarla kaydedilen profili geçersiz kılmak için sunucu IP adresini değiştirin ve IP izin listelerini güncelleyin.",
+      "url": "https://www.meduzavpn.com/tr/sharing#guest-access"
+    },
+    {
+      "id": "router",
+      "question": "Yönlendiricime hangi OpenWrt paketi uygun?",
+      "answer": "opkg kullanan OpenWrt 24.10 için hedefi ve paket mimarisini karşılaştırın. Boyutlara ULTRA içeren tam MeduzaVPN istemcisi ve LuCI paneli dahildir. Bağımlılıklar ve güncellemeler için ek alan gerekir. Lite sürümünde ULTRA yoktur.",
+      "url": "https://www.meduzavpn.com/tr/devices/router#openwrt"
+    }
+  ],
+  "openwrt": {
+    "version": "1.2.95-r382",
+    "checked": "2026-12-16",
+    "firmware": "24.10",
+    "format": "ipk",
+    "source": "https://www.meduzavpn.com/download/openwrt/Packages",
+    "luci": {
+      "filename": "luci-app-meduzavpn.ipk",
+      "arch": "all",
+      "installed_bytes": 81920,
+      "download_bytes": 23908,
+      "sha256": "6beba310db071df2e7619ff8a4bf90e98b116dd66e3f99ff39f6fceb475f1de5"
+    },
+    "targets": [
+      {
+        "filename": "meduzavpn-x86-64.ipk",
+        "arch": "x86_64",
+        "installed_bytes": 44840960,
+        "download_bytes": 16949290,
+        "sha256": "77e17b54b3cbe0f31d69e9cd05b213d007c6ab36de8ecb2690f1fb8f8d9da0cd",
+        "target": "x86/64",
+        "with_luci_bytes": 44922880
+      },
+      {
+        "filename": "meduzavpn-mediatek-filogic.ipk",
+        "arch": "aarch64_cortex-a53",
+        "installed_bytes": 41850880,
+        "download_bytes": 15294214,
+        "sha256": "f1f243d64605cfc1dc5594e06e1423235e98ac3533a990c47b96a57908f467fc",
+        "target": "mediatek/filogic",
+        "with_luci_bytes": 41932800
+      },
+      {
+        "filename": "meduzavpn-ramips-mt7621.ipk",
+        "arch": "mipsel_24kc",
+        "installed_bytes": 48076800,
+        "download_bytes": 15184555,
+        "sha256": "817327c9ca027dd3bb076bb53f1befacec230118e714d70ad3bd902dd9c7c8cd",
+        "target": "ramips/mt7621",
+        "with_luci_bytes": 48158720
+      }
+    ]
+  },
+  "clients": {
+    "summary": "Grafik arayüzü olmayan Linux sistemlerinde CLI kullanın. Apple TV için ayrı bir tvOS uygulaması vardır.",
+    "linux_cli": "https://www.meduzavpn.com/tr/devices/linux",
+    "apple_tv": "https://www.meduzavpn.com/tr/devices/apple-tv"
+  },
   "locations": "https://www.meduzavpn.com/tr/servers",
   "downloads": "https://www.meduzavpn.com/tr/download",
   "plans": [

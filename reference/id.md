@@ -2,6 +2,30 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/id.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [Bagaimana cara menggunakan satu IP untuk bekerja?](https://www.meduzavpn.com/id/personal#work-ip)
+
+Dengan MeduzaVPN PERSONAL, perusahaan bisa mengizinkan IP publik khusus milik server VPN terkelola. Anda tidak perlu mengelola Linux. Periksa IP keluar pada rute kerja. Jika server pindah negara, IP berubah dan daftar izin perlu diperbarui.
+
+## [Bagaimana cara membuka dua situs melalui negara berbeda sekaligus?](https://www.meduzavpn.com/id/split-tunneling#two-countries)
+
+Di MeduzaVPN ULTRA, hubungkan ke Jerman dan arahkan domain kerja melalui Belanda. Tetapkan Jerman sebagai jalur keluar utama. Kedua lokasi harus aktif. Situs lokal dapat memakai Direct di luar VPN tanpa server ketiga. Tempatkan aturan khusus di atas, simpan, lalu hubungkan ulang.
+
+## [Bagaimana cara berbagi VPN dengan keluarga tanpa memberikan kata sandi?](https://www.meduzavpn.com/id/sharing#guest-access)
+
+Kirim undangan sekali pakai untuk satu server MeduzaVPN. Anggota keluarga punya 24 jam untuk menerima lewat akun sendiri. Setelah akses dicabut, perangkat ULTRA mereka terputus dalam beberapa menit. Untuk menonaktifkan profil tersimpan dengan kunci bersama, ubah IP server dan perbarui daftar IP yang diizinkan.
+
+## [Paket OpenWrt mana yang cocok untuk router saya?](https://www.meduzavpn.com/id/devices/router#openwrt)
+
+Untuk OpenWrt 24.10 dengan opkg, cocokkan target dan arsitektur paket. Ukuran mencakup klien MeduzaVPN lengkap dengan ULTRA dan panel LuCI. Sisakan ruang untuk dependensi dan pembaruan. Versi Lite tidak mendukung ULTRA.
+
+**OpenWrt 24.10 · 1.2.95-r382 · LuCI** · [Sumber](https://www.meduzavpn.com/download/openwrt/Packages) · 2026-12-16
+
+- x86/64 · x86_64 · Ukuran terpasang 42.9 MiB
+- mediatek/filogic · aarch64_cortex-a53 · Ukuran terpasang 40.0 MiB
+- ramips/mt7621 · mipsel_24kc · Ukuran terpasang 46.0 MiB
+
+Gunakan CLI untuk Linux tanpa antarmuka grafis. Apple TV memiliki aplikasi tvOS tersendiri. [Linux CLI](https://www.meduzavpn.com/id/devices/linux) · [Apple TV](https://www.meduzavpn.com/id/devices/apple-tv)
+
 ## [Perbandingan protokol](https://www.meduzavpn.com/id/benchmarks)
 
 Dalam pengujian Linux ini, WireGuard mencatat median waktu respons pertama paling singkat. ULTRA v1 mencatat median kecepatan unduhan 1 MiB tertinggi dan median waktu pemulihan paling singkat. Pada kehilangan 2%, satu percobaan WireGuard melampaui batas 10 detik. Interval 95% untuk median kecepatan ULTRA dan MeduzaVPN tumpang tindih pada kondisi ini. Keunggulan yang konsisten di antara keduanya belum terbukti. Uji internal di laboratorium ini menggunakan transfer singkat. Hasil dapat berbeda pada jaringan seluler, saat berpindah Wi-Fi, dan pada unduhan panjang. Kecepatan puncak tidak diukur. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)
