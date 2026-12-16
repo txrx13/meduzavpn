@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-16",
+  "product": "MeduzaVPN",
+  "operator": "IPFB LLC",
+  "repository": "https://github.com/txrx13/meduzavpn",
+  "language": "tr",
+  "json": "https://www.meduzavpn.com/agents/tr.json",
+  "markdown": "https://www.meduzavpn.com/agents/tr.md",
+  "index": "https://www.meduzavpn.com/agents/index.json",
+  "pricing": {
+    "url": "https://www.meduzavpn.com/tr/pricing",
+    "basis": "base_per_server_full_term_before_discounts",
+    "unit": "USD_cent",
+    "key": "months",
+    "note": "Tüm dönem için indirimsiz temel fiyat. Güncel teklifleri ve uygunluğu sipariş sırasında kontrol edin."
+  },
+  "locations": "https://www.meduzavpn.com/tr/servers",
+  "downloads": "https://www.meduzavpn.com/tr/download",
+  "plans": [
+    {
+      "id": "PERSONAL",
+      "url": "https://www.meduzavpn.com/tr/personal",
+      "summary": "Sıradan bir VPN’de onlarca veya yüzlerce yabancı aynı sunucuyu ve IP adresini paylaşır. PERSONAL ile yalnızca sizin hizmetiniz için özel IP’ye sahip ayrı bir sunucuyu otomatik olarak kuruyoruz — 400 Mbps’ye kadar hız, 13 protokol ve tam kontrol.",
+      "dedicated_vps": true,
+      "dedicated_ip": true,
+      "ip_changes_on_location_change": true,
+      "max_mbps": 400,
+      "mode_ids": [
+        "meduza-ultra",
+        "meduza",
+        "wireguard",
+        "openvpn",
+        "vless",
+        "v2ray",
+        "xray",
+        "shadowsocks",
+        "outline",
+        "hysteria",
+        "socks5",
+        "ikev2",
+        "softether"
+      ],
+      "term_usd_cents": {
+        "1": 599,
+        "3": 1699,
+        "6": 3199,
+        "12": 5499
+      }
+    },
+    {
+      "id": "SHARED",
+      "url": "https://www.meduzavpn.com/tr/shared",
+      "summary": "Sunucuyu paylaşın, erişiminiz yine size ait olsun. SHARED, günlük gezinme ve uygulamalar için ayrı bir VPN planıdır: ULTRA ile, bir sunucuda en fazla 10 müşteri.",
+      "dedicated_ip": false,
+      "customers_per_server_max": 10,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "simultaneous_devices_max": null,
+      "term_usd_cents": {
+        "1": 199,
+        "3": 559,
+        "6": 1049,
+        "12": 1833
+      }
+    },
+    {
+      "id": "FREE",
+      "url": "https://www.meduzavpn.com/tr/free",
+      "summary": "FREE, MeduzaVPN'in ayrı bir planıdır: 10 Mbps'ye kadar hız, veri sınırı yok ve ULTRA protokolü. Kanalı ve IP adresini diğer müşterilerle paylaşırsınız. · 1 ay (30 gün) · 1 aktif cihaz",
+      "dedicated_ip": false,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "initial_days": 30,
+      "simultaneous_devices_max": 1,
+      "max_mbps": 10,
+      "card_required": false
+    },
+    {
+      "id": "BUSINESS",
+      "url": "https://www.meduzavpn.com/tr/business",
+      "summary": "Merkezi ekip çalışma alanı: gruplar, split tunneling, hız sınırları ve cihaz başına anahtar",
+      "group_policies": true
+    }
+  ],
+  "modes": [
+    {
+      "id": "meduza-ultra",
+      "name": "MeduzaVPN ULTRA",
+      "url": "https://www.meduzavpn.com/tr/protocols/meduza-ultra"
+    },
+    {
+      "id": "meduza",
+      "name": "MeduzaVPN",
+      "url": "https://www.meduzavpn.com/tr/protocols/meduza"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "url": "https://www.meduzavpn.com/tr/protocols/wireguard"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "url": "https://www.meduzavpn.com/tr/protocols/openvpn"
+    },
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "url": "https://www.meduzavpn.com/tr/protocols/vless"
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "url": "https://www.meduzavpn.com/tr/protocols/v2ray"
+    },
+    {
+      "id": "xray",
+      "name": "Xray",
+      "url": "https://www.meduzavpn.com/tr/protocols/xray"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "url": "https://www.meduzavpn.com/tr/protocols/shadowsocks"
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "url": "https://www.meduzavpn.com/tr/protocols/outline"
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria",
+      "url": "https://www.meduzavpn.com/tr/protocols/hysteria"
+    },
+    {
+      "id": "socks5",
+      "name": "SOCKS5",
+      "url": "https://www.meduzavpn.com/tr/protocols/socks5"
+    },
+    {
+      "id": "ikev2",
+      "name": "IKEv2",
+      "url": "https://www.meduzavpn.com/tr/protocols/ikev2"
+    },
+    {
+      "id": "softether",
+      "name": "SoftEther",
+      "url": "https://www.meduzavpn.com/tr/protocols/softether"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "meduza-ultra",
+      "url": "https://www.meduzavpn.com/tr/protocols/meduza-ultra",
+      "summary": "ULTRA her cihaz için ayrı bir anahtar kullanır ve otomatik olarak yeniden bağlanır. PERSONAL ayrıca WireGuard çekirdeği, ek paket başlığı koruması ve sunucuya özel parametreler içeren MeduzaVPN modunu sunar. SHARED ve FREE, ULTRA kullanır.",
+      "per_device_keys": true,
+      "automatic_recovery": true
+    },
+    {
+      "id": "meduza",
+      "url": "https://www.meduzavpn.com/tr/protocols/meduza",
+      "summary": "MeduzaVPN, başka bir yerden alınmayan, bizim geliştirdiğimiz kendi bağlantı modumuzdur. WireGuard çekirdeği üzerinde çalışır, paket başlıklarını şifreler ve kararsız ve yoğun ağlar dahil olmak üzere kararlı kalacak şekilde tasarlanmıştır.",
+      "core": "WireGuard",
+      "header_protection": true,
+      "per_server_parameters": true
+    }
+  ],
+  "examples": [
+    {
+      "id": "dedicated_ip",
+      "plan": "PERSONAL",
+      "title": "Sunucuyu kurmak için teknik bilgiye veya Linux komutlarına ihtiyacım var mı?",
+      "summary": "Hayır. Sunucu kurulumu, yapılandırması ve bakımı tamamen otomatiktir. MeduzaVPN uygulamasını tek bir Bağlan düğmesiyle kullanırsınız.",
+      "url": "https://www.meduzavpn.com/tr/personal"
+    },
+    {
+      "id": "vpn_and_direct",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Birden fazla VPN'e ihtiyacım var mı?",
+      "summary": "Farklı ülkelerden trafiği yönlendirmek, evet – bir rota, yalnızca sahip olduğunuz bir yere işaret edebilmelidir, bu yüzden en az ikiye ihtiyacınız vardır. Tek bir VPN ile, belirli trafiği doğrudan, VPN üzerinden geçirmek için split tunneling'i kullanabilirsiniz. Bu, genellikle bankacılık veya yabancı adresleri reddeden iş sistemleri için istenen şeydir.",
+      "url": "https://www.meduzavpn.com/tr/split-tunneling",
+      "active_locations": 1,
+      "direct_outside_vpn": true
+    },
+    {
+      "id": "two_countries",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Tek giriş, birçok çıkış",
+      "summary": "Tek ülke ve doğrudan erişim için bir VPN yeterlidir. Aynı anda iki ülkeden çıkış için iki etkin konum gerekir. Doğrudan trafik VPN dışında kalır.",
+      "url": "https://www.meduzavpn.com/tr/split-tunneling",
+      "active_locations": 2,
+      "entry": "A",
+      "first_match_wins": true,
+      "direct_outside_vpn": true,
+      "rules": [
+        [
+          "local.example",
+          "direct"
+        ],
+        [
+          "work.example",
+          "B"
+        ],
+        [
+          "*",
+          "A"
+        ]
+      ],
+      "base_12_months_usd_cents": 10998
+    },
+    {
+      "id": "guest",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Nasıl iptal ederim ve bunun sonrasında ne olur?",
+      "summary": "Bir davet sadece bir kez geçerlidir ve 24 saat sürer. Sadece MeduzaVPN hesabınız üzerinden kabul edilebilir; kendi hesabınızla paylaşmanız mümkün değildir. Aynı paylaşım listesinde \"İptal etmek\" düğmesine basın. MeduzaVPN ULTRA'da misafirin cihazları hemen iptal edilir ve birkaç dakika içinde sunucuya erişimini kaybeder. Diğer protokoller sunucu başına tek bir anahtar kullanır, bu yüzden misafirinizin önceden kaydettiği yapılandırma siz IP’yi değiştirene kadar çalışmaya devam eder — erişimin kesin olarak kapanması gerekiyorsa arayüz tam olarak bunu önerir.",
+      "url": "https://www.meduzavpn.com/tr/sharing",
+      "invite_hours": 24,
+      "single_use": true,
+      "shared_key_may_survive_revocation": true
+    },
+    {
+      "id": "shared_profiles",
+      "plan": "SHARED",
+      "title": "“En fazla 10”, on cihazım anlamına mı geliyor?",
+      "summary": "Hayır. Bu, tek bir paylaşımlı sunucudaki müşteri yerlerini ifade eder; hesabınızda on cihazlık bir sınır değildir. ULTRA'da cihaz sayısı sınırı yoktur; her cihaz kendi profilini alır.",
+      "url": "https://www.meduzavpn.com/tr/shared"
+    },
+    {
+      "id": "free",
+      "plan": "FREE",
+      "title": "Daha özgür bir internet FREE ile başlar",
+      "summary": "Profil ülkesini kendiniz seçersiniz. Yayımlanmış listesindeki siteler, VPN koruması olmadan normal bağlantınız üzerinden açılır. Kaydetmeden önce listeyi inceleyebilirsiniz.",
+      "url": "https://www.meduzavpn.com/tr/free"
+    },
+    {
+      "id": "teams",
+      "plan": "BUSINESS",
+      "title": "Ekipler ve şirketler için VPN",
+      "summary": "Merkezi ekip çalışma alanı: gruplar, split tunneling, hız sınırları ve cihaz başına anahtar",
+      "url": "https://www.meduzavpn.com/tr/business"
+    },
+    {
+      "id": "openwrt",
+      "title": "OpenWrt",
+      "summary": "Tamamen kontrol edilen daemon: tüm protokoller, MeduzaVPN ULTRA dahil. Ayrıca, tüm ayarları buradan router'ın web arayüzünden yapılabileceği bir sayfa.",
+      "url": "https://www.meduzavpn.com/tr/devices/router",
+      "full_daemon_required_for_ultra": true,
+      "packages": "https://github.com/txrx13/meduzavpn#routers"
+    }
+  ]
+}

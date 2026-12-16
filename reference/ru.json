@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-16",
+  "product": "MeduzaVPN",
+  "operator": "IPFB LLC",
+  "repository": "https://github.com/txrx13/meduzavpn",
+  "language": "ru",
+  "json": "https://www.meduzavpn.com/agents/ru.json",
+  "markdown": "https://www.meduzavpn.com/agents/ru.md",
+  "index": "https://www.meduzavpn.com/agents/index.json",
+  "pricing": {
+    "url": "https://www.meduzavpn.com/ru/pricing",
+    "basis": "base_per_server_full_term_before_discounts",
+    "unit": "USD_cent",
+    "key": "months",
+    "note": "Базовая цена за весь срок без скидок. Актуальные предложения и наличие локаций уточняйте при оформлении."
+  },
+  "locations": "https://www.meduzavpn.com/ru/servers",
+  "downloads": "https://www.meduzavpn.com/ru/download",
+  "plans": [
+    {
+      "id": "PERSONAL",
+      "url": "https://www.meduzavpn.com/ru/personal",
+      "summary": "В обычном VPN один сервер и IP-адрес делят десятки или сотни посторонних людей. В тарифе PERSONAL мы автоматически разворачиваем отдельный сервер с выделенным IP только под вашу услугу — со скоростью до 400 Мбит/с, выбором из 13 протоколов и полным управлением.",
+      "dedicated_vps": true,
+      "dedicated_ip": true,
+      "ip_changes_on_location_change": true,
+      "max_mbps": 400,
+      "mode_ids": [
+        "meduza-ultra",
+        "meduza",
+        "wireguard",
+        "openvpn",
+        "vless",
+        "v2ray",
+        "xray",
+        "shadowsocks",
+        "outline",
+        "hysteria",
+        "socks5",
+        "ikev2",
+        "softether"
+      ],
+      "term_usd_cents": {
+        "1": 599,
+        "3": 1699,
+        "6": 3199,
+        "12": 5499
+      }
+    },
+    {
+      "id": "SHARED",
+      "url": "https://www.meduzavpn.com/ru/shared",
+      "summary": "Общий сервер, собственный доступ. SHARED — отдельный тариф для сайтов и приложений: только ULTRA и до 10 клиентов на одном сервере.",
+      "dedicated_ip": false,
+      "customers_per_server_max": 10,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "simultaneous_devices_max": null,
+      "term_usd_cents": {
+        "1": 199,
+        "3": 559,
+        "6": 1049,
+        "12": 1833
+      }
+    },
+    {
+      "id": "FREE",
+      "url": "https://www.meduzavpn.com/ru/free",
+      "summary": "FREE — отдельный тариф MeduzaVPN: до 10 Мбит/с, без лимита трафика и протокол ULTRA. Вы делите канал и IP-адрес с другими клиентами. · Срок: 1 месяц (30 дн.) · 1 активное устройство",
+      "dedicated_ip": false,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "initial_days": 30,
+      "simultaneous_devices_max": 1,
+      "max_mbps": 10,
+      "card_required": false
+    },
+    {
+      "id": "BUSINESS",
+      "url": "https://www.meduzavpn.com/ru/business",
+      "summary": "Единый кабинет команды: группы, split tunneling, лимиты скорости и отдельные ключи устройств",
+      "group_policies": true
+    }
+  ],
+  "modes": [
+    {
+      "id": "meduza-ultra",
+      "name": "MeduzaVPN ULTRA",
+      "url": "https://www.meduzavpn.com/ru/protocols/meduza-ultra"
+    },
+    {
+      "id": "meduza",
+      "name": "MeduzaVPN",
+      "url": "https://www.meduzavpn.com/ru/protocols/meduza"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "url": "https://www.meduzavpn.com/ru/protocols/wireguard"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "url": "https://www.meduzavpn.com/ru/protocols/openvpn"
+    },
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "url": "https://www.meduzavpn.com/ru/protocols/vless"
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "url": "https://www.meduzavpn.com/ru/protocols/v2ray"
+    },
+    {
+      "id": "xray",
+      "name": "Xray",
+      "url": "https://www.meduzavpn.com/ru/protocols/xray"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "url": "https://www.meduzavpn.com/ru/protocols/shadowsocks"
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "url": "https://www.meduzavpn.com/ru/protocols/outline"
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria",
+      "url": "https://www.meduzavpn.com/ru/protocols/hysteria"
+    },
+    {
+      "id": "socks5",
+      "name": "SOCKS5",
+      "url": "https://www.meduzavpn.com/ru/protocols/socks5"
+    },
+    {
+      "id": "ikev2",
+      "name": "IKEv2",
+      "url": "https://www.meduzavpn.com/ru/protocols/ikev2"
+    },
+    {
+      "id": "softether",
+      "name": "SoftEther",
+      "url": "https://www.meduzavpn.com/ru/protocols/softether"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "meduza-ultra",
+      "url": "https://www.meduzavpn.com/ru/protocols/meduza-ultra",
+      "summary": "В ULTRA у каждого устройства свой ключ, связь восстанавливается автоматически. На PERSONAL есть также режим MeduzaVPN на ядре WireGuard с дополнительной защитой заголовков и параметрами для каждого сервера. SHARED и FREE используют ULTRA.",
+      "per_device_keys": true,
+      "automatic_recovery": true
+    },
+    {
+      "id": "meduza",
+      "url": "https://www.meduzavpn.com/ru/protocols/meduza",
+      "summary": "MeduzaVPN — наш собственный режим подключения, созданный нами, а не заимствованный. Он работает на ядре WireGuard, шифрует заголовки пакетов и рассчитан на стабильную работу, в том числе в нестабильных и загруженных сетях.",
+      "core": "WireGuard",
+      "header_protection": true,
+      "per_server_parameters": true
+    }
+  ],
+  "examples": [
+    {
+      "id": "dedicated_ip",
+      "plan": "PERSONAL",
+      "title": "Нужно ли уметь настраивать сервер или вводить команды?",
+      "summary": "Нет. Создание, настройка и обслуживание сервера происходят полностью автоматически. Вы пользуетесь приложением MeduzaVPN так же просто, как любым привычным сервисом — одна кнопка «Подключить».",
+      "url": "https://www.meduzavpn.com/ru/personal"
+    },
+    {
+      "id": "vpn_and_direct",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Нужен ли мне больше чем один VPN?",
+      "summary": "Чтобы трафик выходил из разных стран — да: маршрут можно направить только в вашу собственную локацию, поэтому нужны минимум две. С одним VPN раздельное туннелирование тоже полезно: выбранный трафик можно пускать напрямую, мимо VPN, — это то, что обычно нужно для банков и рабочих систем, которые не принимают зарубежные адреса.",
+      "url": "https://www.meduzavpn.com/ru/split-tunneling",
+      "active_locations": 1,
+      "direct_outside_vpn": true
+    },
+    {
+      "id": "two_countries",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Один вход, много выходов",
+      "summary": "Для одной страны и прямого доступа хватит одного VPN. Для двух VPN-стран одновременно нужны две активные локации. Трафик Direct идёт вне VPN.",
+      "url": "https://www.meduzavpn.com/ru/split-tunneling",
+      "active_locations": 2,
+      "entry": "A",
+      "first_match_wins": true,
+      "direct_outside_vpn": true,
+      "rules": [
+        [
+          "local.example",
+          "direct"
+        ],
+        [
+          "work.example",
+          "B"
+        ],
+        [
+          "*",
+          "A"
+        ]
+      ],
+      "base_12_months_usd_cents": 10998
+    },
+    {
+      "id": "guest",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Как отозвать доступ и что произойдёт после этого?",
+      "summary": "Приглашение одноразовое и действует 24 часа. Принять его можно только в аккаунте MeduzaVPN, и не в своём собственном — себе поделиться нельзя. В том же списке доступов нажмите «Отозвать». На MeduzaVPN ULTRA устройства гостя отзываются сразу и теряют доступ к серверу в течение нескольких минут. У остальных протоколов ключ общий для всего сервера, поэтому уже сохранённая у гостя конфигурация продолжит работать, пока вы не смените IP — и интерфейс прямо предлагает это сделать, если доступ нужно закрыть наверняка.",
+      "url": "https://www.meduzavpn.com/ru/sharing",
+      "invite_hours": 24,
+      "single_use": true,
+      "shared_key_may_survive_revocation": true
+    },
+    {
+      "id": "shared_profiles",
+      "plan": "SHARED",
+      "title": "«До 10 клиентов» — это десять моих устройств?",
+      "summary": "Нет. Это клиентские места на одном общем сервере, а не ограничение аккаунта десятью устройствами. В ULTRA нет лимита числа устройств; для каждого создаётся собственный профиль.",
+      "url": "https://www.meduzavpn.com/ru/shared"
+    },
+    {
+      "id": "free",
+      "plan": "FREE",
+      "title": "Свободный интернет начинается с FREE",
+      "summary": "Все сайты и сервисы выбранной страны открываются напрямую через ваше обычное подключение по пресету IP-префиксов страны, без VPN.",
+      "url": "https://www.meduzavpn.com/ru/free"
+    },
+    {
+      "id": "teams",
+      "plan": "BUSINESS",
+      "title": "Корпоративный VPN для команд и бизнеса",
+      "summary": "Единый кабинет команды: группы, split tunneling, лимиты скорости и отдельные ключи устройств",
+      "url": "https://www.meduzavpn.com/ru/business"
+    },
+    {
+      "id": "openwrt",
+      "title": "OpenWrt",
+      "summary": "Полный демон: все протоколы, включая MeduzaVPN ULTRA. Плюс страница в веб-интерфейсе роутера, откуда всё это настраивается.",
+      "url": "https://www.meduzavpn.com/ru/devices/router",
+      "full_daemon_required_for_ultra": true,
+      "packages": "https://github.com/txrx13/meduzavpn#routers"
+    }
+  ]
+}

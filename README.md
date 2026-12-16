@@ -23,6 +23,18 @@
 
 ---
 
+## Choose a MeduzaVPN setup
+
+**[MeduzaVPN PERSONAL](https://www.meduzavpn.com/personal?utm_source=github&utm_medium=referral&utm_campaign=setup_v1&utm_content=personal)** provisions a managed VPS with your own dedicated IP. On supported builds, **[ULTRA](https://www.meduzavpn.com/protocols/meduza-ultra)** gives each device a key, recovers connections automatically and supports routing to multiple exits. **[MeduzaVPN mode](https://www.meduzavpn.com/protocols/meduza)** is a separate WireGuard-based option.
+
+| What do you need? | How it works |
+|---|---|
+| Two VPN countries at once | [One entry, two active locations](https://www.meduzavpn.com/split-tunneling?utm_source=github&utm_medium=referral&utm_campaign=setup_v1&utm_content=routes). For one VPN plus Direct, one location is enough. Direct bypasses the VPN. |
+| Share access with family | [Invite a guest under their own account](https://www.meduzavpn.com/sharing?utm_source=github&utm_medium=referral&utm_campaign=setup_v1&utm_content=sharing). Check the revocation limits for saved profiles. |
+| Compare costs | [See plans and billing terms](https://www.meduzavpn.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=setup_v1&utm_content=pricing). SHARED and FREE use shared IPs. |
+
+[Configuration examples · 12 languages](reference/README.md) · [Примеры на русском](reference/ru.md) · [Product data (JSON)](reference/index.json) · [Downloads](#downloads)
+
 ## Current release: [MeduzaVPN 1.2.95 (382)](releases/1.2.95-382.md)
 
 **Build 382 (`1.2.95`) is live across every direct download, signed APT/DNF Linux repository, OpenWrt feed, and GitHub Release: Android (website APK), Windows (installer and CLI), macOS (direct DMG and CLI), Linux (packages, archives, apt/dnf) and routers/OpenWrt.** Build 382 is also live in TestFlight and submitted for review on Google Play and on the App Store for iPhone/iPad, Mac, and Apple TV (`1.2.94` is live on Google Play, the iOS App Store, and the Mac App Store).
@@ -389,19 +401,20 @@ B53E 4BF4 D6EF A6F0 E2B7  EF7B 4843 39BB 9BE9 9052
 ## Documentation, Protocols & Platform Guides
 
 ### VPN Protocols Supported
-- **[MeduzaVPN ULTRA](https://www.meduzavpn.com/protocols/meduza-ultra)** — Flagship stealth & high-throughput VPN protocol for restrictive networks and active DPI
+- **[MeduzaVPN ULTRA](https://www.meduzavpn.com/protocols/meduza-ultra)** — Automatic recovery, per-device credentials and multi-exit routing on supported clients
+- **[MeduzaVPN mode](https://www.meduzavpn.com/protocols/meduza)** — WireGuard core with additional header protection
 - **[VLESS](https://www.meduzavpn.com/protocols/vless)** (`VLESS` & `VLESS-2` Reality) · **[Hysteria 2](https://www.meduzavpn.com/protocols/hysteria)** (`QUIC` / `UDP`) · **[WireGuard](https://www.meduzavpn.com/protocols/wireguard)**
-- **[OpenVPN](https://www.meduzavpn.com/protocols/openvpn)** (`UDP` / `TCP`) · **[IKEv2 / IPsec](https://www.meduzavpn.com/protocols/ikev2)** · **[Shadowsocks](https://www.meduzavpn.com/protocols/shadowsocks)** · **[Trojan](https://www.meduzavpn.com/protocols/trojan)** · **[Xray](https://www.meduzavpn.com/protocols/xray)** · **[V2Ray](https://www.meduzavpn.com/protocols/v2ray)** · **[SOCKS5](https://www.meduzavpn.com/protocols/socks)**
+- **[OpenVPN](https://www.meduzavpn.com/protocols/openvpn)** (`UDP` / `TCP`) · **[IKEv2 / IPsec](https://www.meduzavpn.com/protocols/ikev2)** · **[Shadowsocks](https://www.meduzavpn.com/protocols/shadowsocks)** · **[Xray](https://www.meduzavpn.com/protocols/xray)** · **[V2Ray](https://www.meduzavpn.com/protocols/v2ray)** · **[SOCKS5](https://www.meduzavpn.com/protocols/socks5)**
 
 ### Platforms & Devices
 - **Desktop:** [Windows](https://www.meduzavpn.com/devices/windows) · [macOS](https://www.meduzavpn.com/devices/mac) · [Linux (GUI & CLI, apt/dnf)](https://www.meduzavpn.com/devices/linux)
-- **Mobile:** [iOS (iPhone & iPad)](https://www.meduzavpn.com/devices/ios) · [Android](https://www.meduzavpn.com/devices/android)
-- **Routers & Smart TV:** [OpenWrt / LuCI & MikroTik Routers](https://www.meduzavpn.com/devices/router) · [Android TV, Google TV & Fire TV](https://www.meduzavpn.com/devices/tv) · [Apple TV (tvOS)](https://www.meduzavpn.com/devices/apple-tv)
+- **Mobile:** [iPhone](https://www.meduzavpn.com/devices/iphone) · [iPad](https://www.meduzavpn.com/devices/ipad) · [Android](https://www.meduzavpn.com/devices/android)
+- **Routers & Smart TV:** [OpenWrt / LuCI & MikroTik Routers](https://www.meduzavpn.com/devices/router) · [Android TV & Google TV](https://www.meduzavpn.com/devices/android-tv) · [Fire TV](https://www.meduzavpn.com/devices/fire-tv) · [Apple TV (tvOS)](https://www.meduzavpn.com/devices/apple-tv)
 
 ### Plans & Core Features
 - **[PERSONAL VPN](https://www.meduzavpn.com/personal)** (Dedicated personal VPN server & static IP) · **[SHARED VPN](https://www.meduzavpn.com/shared)** · **[FREE VPN](https://www.meduzavpn.com/free)** · **[MeduzaVPN Business & OpenAPI](https://www.meduzavpn.com/business)**
-- **[All 34+ Server Countries](https://www.meduzavpn.com/servers)** · **[Reverse VPN (Russia IP)](https://www.meduzavpn.com/reverse-vpn)** · **[Split Tunneling](https://www.meduzavpn.com/split-tunneling)** · **[Guides & Knowledge Base](https://www.meduzavpn.com/guides)**
-- **Languages:** [English](https://www.meduzavpn.com/) · [Русский](https://www.meduzavpn.com/ru) · [中文](https://www.meduzavpn.com/cn) · [Deutsch](https://www.meduzavpn.com/de) · [Español](https://www.meduzavpn.com/es) · [Français](https://www.meduzavpn.com/fr) · [Italiano](https://www.meduzavpn.com/it) · [Português](https://www.meduzavpn.com/pt) · [العربية](https://www.meduzavpn.com/ar) · [Türkçe](https://www.meduzavpn.com/tr) · [Bahasa Indonesia](https://www.meduzavpn.com/id) · [فارسی](https://www.meduzavpn.com/fa)
+- **[Available locations](https://www.meduzavpn.com/servers)** · **[Reverse VPN (Russia IP)](https://www.meduzavpn.com/reverse-vpn)** · **[Split Tunneling](https://www.meduzavpn.com/split-tunneling)** · **[Guides & Knowledge Base](https://www.meduzavpn.com/guides)**
+- **Languages:** [English](https://www.meduzavpn.com/) · [Русский](https://www.meduzavpn.com/ru) · [中文](https://www.meduzavpn.com/cn) · [Deutsch](https://www.meduzavpn.com/de) · [Español](https://www.meduzavpn.com/es) · [Français](https://www.meduzavpn.com/fr) · [Italiano](https://www.meduzavpn.com/it) · [Português](https://www.meduzavpn.com/pt) · [العربية](https://www.meduzavpn.com/ar) · [Türkçe](https://www.meduzavpn.com/tr) · [Bahasa Indonesia](https://www.meduzavpn.com/id) · [اردو](https://www.meduzavpn.com/ur)
 
 ---
 

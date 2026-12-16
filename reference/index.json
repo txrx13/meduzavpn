@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-16",
+  "product": "MeduzaVPN",
+  "operator": "IPFB LLC",
+  "repository": "https://github.com/txrx13/meduzavpn",
+  "languages": [
+    {
+      "code": "en",
+      "language": "en",
+      "name": "English",
+      "json": "https://www.meduzavpn.com/agents/en.json",
+      "markdown": "https://www.meduzavpn.com/agents/en.md"
+    },
+    {
+      "code": "ru",
+      "language": "ru",
+      "name": "Русский",
+      "json": "https://www.meduzavpn.com/agents/ru.json",
+      "markdown": "https://www.meduzavpn.com/agents/ru.md"
+    },
+    {
+      "code": "cn",
+      "language": "zh-CN",
+      "name": "中文",
+      "json": "https://www.meduzavpn.com/agents/cn.json",
+      "markdown": "https://www.meduzavpn.com/agents/cn.md"
+    },
+    {
+      "code": "pt",
+      "language": "pt",
+      "name": "Português",
+      "json": "https://www.meduzavpn.com/agents/pt.json",
+      "markdown": "https://www.meduzavpn.com/agents/pt.md"
+    },
+    {
+      "code": "es",
+      "language": "es",
+      "name": "Español",
+      "json": "https://www.meduzavpn.com/agents/es.json",
+      "markdown": "https://www.meduzavpn.com/agents/es.md"
+    },
+    {
+      "code": "de",
+      "language": "de",
+      "name": "Deutsch",
+      "json": "https://www.meduzavpn.com/agents/de.json",
+      "markdown": "https://www.meduzavpn.com/agents/de.md"
+    },
+    {
+      "code": "fr",
+      "language": "fr",
+      "name": "Français",
+      "json": "https://www.meduzavpn.com/agents/fr.json",
+      "markdown": "https://www.meduzavpn.com/agents/fr.md"
+    },
+    {
+      "code": "tr",
+      "language": "tr",
+      "name": "Türkçe",
+      "json": "https://www.meduzavpn.com/agents/tr.json",
+      "markdown": "https://www.meduzavpn.com/agents/tr.md"
+    },
+    {
+      "code": "it",
+      "language": "it",
+      "name": "Italiano",
+      "json": "https://www.meduzavpn.com/agents/it.json",
+      "markdown": "https://www.meduzavpn.com/agents/it.md"
+    },
+    {
+      "code": "id",
+      "language": "id",
+      "name": "Bahasa Indonesia",
+      "json": "https://www.meduzavpn.com/agents/id.json",
+      "markdown": "https://www.meduzavpn.com/agents/id.md"
+    },
+    {
+      "code": "ur",
+      "language": "ur",
+      "name": "اردو",
+      "json": "https://www.meduzavpn.com/agents/ur.json",
+      "markdown": "https://www.meduzavpn.com/agents/ur.md"
+    },
+    {
+      "code": "ar",
+      "language": "ar",
+      "name": "العربية",
+      "json": "https://www.meduzavpn.com/agents/ar.json",
+      "markdown": "https://www.meduzavpn.com/agents/ar.md"
+    }
+  ]
+}

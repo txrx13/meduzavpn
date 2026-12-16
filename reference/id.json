@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-16",
+  "product": "MeduzaVPN",
+  "operator": "IPFB LLC",
+  "repository": "https://github.com/txrx13/meduzavpn",
+  "language": "id",
+  "json": "https://www.meduzavpn.com/agents/id.json",
+  "markdown": "https://www.meduzavpn.com/agents/id.md",
+  "index": "https://www.meduzavpn.com/agents/index.json",
+  "pricing": {
+    "url": "https://www.meduzavpn.com/id/pricing",
+    "basis": "base_per_server_full_term_before_discounts",
+    "unit": "USD_cent",
+    "key": "months",
+    "note": "Harga dasar untuk seluruh periode sebelum diskon. Periksa penawaran dan ketersediaan saat memesan."
+  },
+  "locations": "https://www.meduzavpn.com/id/servers",
+  "downloads": "https://www.meduzavpn.com/id/download",
+  "plans": [
+    {
+      "id": "PERSONAL",
+      "url": "https://www.meduzavpn.com/id/personal",
+      "summary": "Pada VPN biasa, puluhan atau ratusan orang asing berbagi server dan alamat IP yang sama. Dengan PERSONAL, kami menyiapkan server khusus dengan IP tersendiri secara otomatis hanya untuk layanan Anda — hingga 400 Mbps, 13 protokol, dan kendali penuh.",
+      "dedicated_vps": true,
+      "dedicated_ip": true,
+      "ip_changes_on_location_change": true,
+      "max_mbps": 400,
+      "mode_ids": [
+        "meduza-ultra",
+        "meduza",
+        "wireguard",
+        "openvpn",
+        "vless",
+        "v2ray",
+        "xray",
+        "shadowsocks",
+        "outline",
+        "hysteria",
+        "socks5",
+        "ikev2",
+        "softether"
+      ],
+      "term_usd_cents": {
+        "1": 599,
+        "3": 1699,
+        "6": 3199,
+        "12": 5499
+      }
+    },
+    {
+      "id": "SHARED",
+      "url": "https://www.meduzavpn.com/id/shared",
+      "summary": "Berbagi server, tetap dengan akses Anda sendiri. SHARED adalah paket VPN tersendiri untuk menjelajah dan aplikasi sehari-hari, dengan ULTRA dan hingga 10 pelanggan dalam satu server.",
+      "dedicated_ip": false,
+      "customers_per_server_max": 10,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "simultaneous_devices_max": null,
+      "term_usd_cents": {
+        "1": 199,
+        "3": 559,
+        "6": 1049,
+        "12": 1833
+      }
+    },
+    {
+      "id": "FREE",
+      "url": "https://www.meduzavpn.com/id/free",
+      "summary": "FREE adalah paket MeduzaVPN tersendiri: hingga 10 Mbps, tanpa batas data, dan protokol ULTRA. Anda berbagi saluran dan alamat IP dengan pelanggan lain. · 1 bulan (30 hari) · 1 perangkat aktif",
+      "dedicated_ip": false,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "initial_days": 30,
+      "simultaneous_devices_max": 1,
+      "max_mbps": 10,
+      "card_required": false
+    },
+    {
+      "id": "BUSINESS",
+      "url": "https://www.meduzavpn.com/id/business",
+      "summary": "Ruang kerja tim terpusat: grup, split tunneling, batas kecepatan & kunci per perangkat",
+      "group_policies": true
+    }
+  ],
+  "modes": [
+    {
+      "id": "meduza-ultra",
+      "name": "MeduzaVPN ULTRA",
+      "url": "https://www.meduzavpn.com/id/protocols/meduza-ultra"
+    },
+    {
+      "id": "meduza",
+      "name": "MeduzaVPN",
+      "url": "https://www.meduzavpn.com/id/protocols/meduza"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "url": "https://www.meduzavpn.com/id/protocols/wireguard"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "url": "https://www.meduzavpn.com/id/protocols/openvpn"
+    },
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "url": "https://www.meduzavpn.com/id/protocols/vless"
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "url": "https://www.meduzavpn.com/id/protocols/v2ray"
+    },
+    {
+      "id": "xray",
+      "name": "Xray",
+      "url": "https://www.meduzavpn.com/id/protocols/xray"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "url": "https://www.meduzavpn.com/id/protocols/shadowsocks"
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "url": "https://www.meduzavpn.com/id/protocols/outline"
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria",
+      "url": "https://www.meduzavpn.com/id/protocols/hysteria"
+    },
+    {
+      "id": "socks5",
+      "name": "SOCKS5",
+      "url": "https://www.meduzavpn.com/id/protocols/socks5"
+    },
+    {
+      "id": "ikev2",
+      "name": "IKEv2",
+      "url": "https://www.meduzavpn.com/id/protocols/ikev2"
+    },
+    {
+      "id": "softether",
+      "name": "SoftEther",
+      "url": "https://www.meduzavpn.com/id/protocols/softether"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "meduza-ultra",
+      "url": "https://www.meduzavpn.com/id/protocols/meduza-ultra",
+      "summary": "ULTRA menggunakan kunci terpisah untuk tiap perangkat dan tersambung kembali secara otomatis. PERSONAL juga menyediakan mode MeduzaVPN dengan inti WireGuard, perlindungan tambahan untuk header paket dan parameter khusus tiap server. SHARED dan FREE menggunakan ULTRA.",
+      "per_device_keys": true,
+      "automatic_recovery": true
+    },
+    {
+      "id": "meduza",
+      "url": "https://www.meduzavpn.com/id/protocols/meduza",
+      "summary": "MeduzaVPN adalah mode koneksi kami sendiri, yang dikembangkan oleh kami sendiri, bukan diambil dari sumber lain. Mode ini berjalan di atas inti WireGuard, mengenkripsi header paket, dan dirancang agar tetap stabil, termasuk pada jaringan yang tidak stabil dan padat.",
+      "core": "WireGuard",
+      "header_protection": true,
+      "per_server_parameters": true
+    }
+  ],
+  "examples": [
+    {
+      "id": "dedicated_ip",
+      "plan": "PERSONAL",
+      "title": "Apakah saya perlu keahlian teknis atau perintah Linux?",
+      "summary": "Tidak. Pembuatan, pengaturan, dan pemeliharaan server berlangsung otomatis. Anda cukup menekan tombol Hubungkan di aplikasi MeduzaVPN.",
+      "url": "https://www.meduzavpn.com/id/personal"
+    },
+    {
+      "id": "vpn_and_direct",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Apakah saya membutuhkan VPN lebih dari satu?",
+      "summary": "Untuk mengarahkan lalu lintas dari berbagai negara – ya – sebuah rute hanya dapat menunjuk ke lokasi yang sudah Anda miliki, sehingga Anda membutuhkan setidaknya dua. Dengan VPN tunggal, Anda tetap dapat menggunakan split tunneling untuk mengirim lalu lintas yang dipilih secara langsung, tanpa VPN – yang merupakan hal yang biasanya diinginkan untuk layanan perbankan atau sistem kerja yang menolak alamat asing.",
+      "url": "https://www.meduzavpn.com/id/split-tunneling",
+      "active_locations": 1,
+      "direct_outside_vpn": true
+    },
+    {
+      "id": "two_countries",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Satu pintu masuk, banyak pintu keluar",
+      "summary": "Satu VPN cukup untuk satu negara dan akses langsung. Dua negara VPN sekaligus memerlukan dua lokasi aktif. Lalu lintas langsung berada di luar VPN.",
+      "url": "https://www.meduzavpn.com/id/split-tunneling",
+      "active_locations": 2,
+      "entry": "A",
+      "first_match_wins": true,
+      "direct_outside_vpn": true,
+      "rules": [
+        [
+          "local.example",
+          "direct"
+        ],
+        [
+          "work.example",
+          "B"
+        ],
+        [
+          "*",
+          "A"
+        ]
+      ],
+      "base_12_months_usd_cents": 10998
+    },
+    {
+      "id": "guest",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Bagaimana cara membatalkan akses, dan apa yang terjadi setelahnya?",
+      "summary": "Undangan ini bersifat sekali pakai dan berlaku selama 24 jam. Undangan ini hanya dapat diterima melalui akun MeduzaVPN, dan tidak melalui akun Anda sendiri – Anda tidak dapat membagikannya kepada diri sendiri. Tekan \"Batalkan\" di daftar berbagi yang sama. Pada MeduzaVPN ULTRA, perangkat tamu langsung dicabut dan kehilangan akses ke server dalam beberapa menit. Protokol lain menggunakan satu kunci per server, sehingga konfigurasi yang sudah disimpan tamu tetap berfungsi sampai Anda mengubah IP — dan antarmuka menawarkan hal itu jika akses harus benar-benar ditutup.",
+      "url": "https://www.meduzavpn.com/id/sharing",
+      "invite_hours": 24,
+      "single_use": true,
+      "shared_key_may_survive_revocation": true
+    },
+    {
+      "id": "shared_profiles",
+      "plan": "SHARED",
+      "title": "Apakah “hingga 10” berarti sepuluh perangkat saya?",
+      "summary": "Tidak. Ini menggambarkan tempat pelanggan di satu server bersama, bukan batas sepuluh perangkat di akun Anda. ULTRA tidak membatasi jumlah perangkat; setiap perangkat mendapatkan profilnya sendiri.",
+      "url": "https://www.meduzavpn.com/id/shared"
+    },
+    {
+      "id": "free",
+      "plan": "FREE",
+      "title": "Internet yang lebih bebas dimulai dengan FREE",
+      "summary": "Anda sendiri yang memilih negara profil. Situs dalam daftar resminya dibuka lewat koneksi biasa Anda, tanpa perlindungan VPN. Anda dapat meninjau daftar sebelum menyimpan.",
+      "url": "https://www.meduzavpn.com/id/free"
+    },
+    {
+      "id": "teams",
+      "plan": "BUSINESS",
+      "title": "VPN untuk tim dan perusahaan",
+      "summary": "Ruang kerja tim terpusat: grup, split tunneling, batas kecepatan & kunci per perangkat",
+      "url": "https://www.meduzavpn.com/id/business"
+    },
+    {
+      "id": "openwrt",
+      "title": "OpenWrt",
+      "summary": "Seluruh daemon: semua protokol, termasuk MeduzaVPN ULTRA. Selain itu, ada halaman di antarmuka web router untuk mengatur semuanya dari sana.",
+      "url": "https://www.meduzavpn.com/id/devices/router",
+      "full_daemon_required_for_ultra": true,
+      "packages": "https://github.com/txrx13/meduzavpn#routers"
+    }
+  ]
+}
