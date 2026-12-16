@@ -1,0 +1,69 @@
+# MeduzaVPN · Français
+
+IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/fr.json) · [GitHub](https://github.com/txrx13/meduzavpn)
+
+## [PERSONAL](https://www.meduzavpn.com/fr/personal)
+
+Dans un VPN classique, des dizaines ou des centaines d’inconnus partagent le même serveur et la même adresse IP. Avec PERSONAL, nous déployons automatiquement un serveur dédié avec sa propre IP uniquement pour votre service — jusqu’à 400 Mbit/s, 13 protocoles et un contrôle complet.
+
+## [SHARED](https://www.meduzavpn.com/fr/shared)
+
+Partagez un serveur, gardez votre propre accès. SHARED est une formule VPN à part pour la navigation et les applications du quotidien, avec ULTRA et jusqu’à 10 clients sur un même serveur.
+
+## [FREE](https://www.meduzavpn.com/fr/free)
+
+FREE est un forfait MeduzaVPN à part : jusqu'à 10 Mbps, aucune limite de données et le protocole ULTRA. Vous partagez le canal et l'adresse IP avec d'autres clients. · 1 mois (30 jours) · 1 appareil actif
+
+## [BUSINESS](https://www.meduzavpn.com/fr/business)
+
+Espace d’équipe centralisé : groupes, split tunneling, limites de débit et clés par appareil
+
+## [MeduzaVPN ULTRA](https://www.meduzavpn.com/fr/protocols/meduza-ultra)
+
+ULTRA utilise une clé par appareil et se reconnecte automatiquement. PERSONAL propose aussi le mode MeduzaVPN avec un cœur WireGuard, une protection supplémentaire des en-têtes et des paramètres propres à chaque serveur. SHARED et FREE utilisent ULTRA.
+
+## [MeduzaVPN](https://www.meduzavpn.com/fr/protocols/meduza)
+
+MeduzaVPN est notre propre mode de connexion, développé par nous plutôt que repris d'ailleurs. Il repose sur un cœur WireGuard, chiffre les en-têtes des paquets et est conçu pour rester stable, y compris sur les réseaux instables et encombrés.
+
+## [Ai-je besoin de compétences techniques ou de commandes Linux ?](https://www.meduzavpn.com/fr/personal)
+
+Non. Le déploiement, la configuration et la maintenance du serveur sont entièrement automatiques. Vous utilisez l’application MeduzaVPN en un clic.
+
+## [Ai-je besoin de plus d'un VPN ?](https://www.meduzavpn.com/fr/split-tunneling)
+
+Pour diriger le trafic vers différents pays, oui – un itinéraire ne peut pointer qu'vers un endroit que vous possédez déjà, il faut donc au moins deux. Avec un seul VPN, vous pouvez toujours utiliser le "split tunneling" pour envoyer le trafic sélectionné directement, sans passer par le VPN, ce qui est ce que les gens recherchent généralement pour les systèmes bancaires ou les systèmes de travail qui rejettent les adresses étrangères.
+
+## [Une entrée, plusieurs sorties](https://www.meduzavpn.com/fr/split-tunneling)
+
+Un VPN suffit pour un pays et un accès direct. Pour deux pays en même temps, il faut deux sites VPN actifs. Le trafic direct passe hors du VPN.
+
+## [Comment annuler l'accès, et quelles sont les conséquences ?](https://www.meduzavpn.com/fr/sharing)
+
+Une invitation est unique et est valable pendant 24 heures. Elle ne peut être acceptée qu'au sein d'un compte MeduzaVPN, et non dans votre propre compte – vous ne pouvez pas la partager avec vous-même. Appuyez sur « Annuler » dans la même liste des partages. Avec MeduzaVPN ULTRA, les appareils de l'invité sont révoqués aussitôt et perdent l'accès au serveur en quelques minutes. Les autres protocoles utilisent une seule clé par serveur : une configuration déjà enregistrée par votre invité continue de fonctionner jusqu'à ce que vous changiez d'IP — et l'interface vous le propose justement si l'accès doit être coupé à coup sûr.
+
+## [« Jusqu’à 10 » signifie-t-il dix de mes appareils ?](https://www.meduzavpn.com/fr/shared)
+
+Non. Il s’agit des places clients sur un serveur partagé, et non d’une limite de dix appareils sur votre compte. ULTRA n’impose aucune limite du nombre d’appareils ; chaque appareil reçoit son propre profil.
+
+## [Un internet plus libre commence avec FREE](https://www.meduzavpn.com/fr/free)
+
+Vous choisissez vous-même le pays du profil. Les sites de sa liste publiée s'ouvrent via votre connexion habituelle, sans protection VPN. Vous pouvez consulter la liste avant d'enregistrer.
+
+## [VPN pour les équipes et les entreprises](https://www.meduzavpn.com/fr/business)
+
+Espace d’équipe centralisé : groupes, split tunneling, limites de débit et clés par appareil
+
+## [OpenWrt](https://www.meduzavpn.com/fr/devices/router)
+
+Le daemon complet : tous les protocoles, y compris MeduzaVPN ULTRA. De plus, une page dans l'interface web du routeur pour le configurer entièrement.
+
+## [Choisissez votre offre](https://www.meduzavpn.com/fr/pricing)
+
+Prix de base pour toute la durée, hors remises. Vérifiez les offres et la disponibilité lors de la commande.
+
+**PERSONAL** · 1 mois — USD 5.99 · 3 mois — USD 16.99 · 6 mois — USD 31.99 · 12 mois — USD 54.99
+
+**SHARED** · 1 mois — USD 1.99 · 3 mois — USD 5.59 · 6 mois — USD 10.49 · 12 mois — USD 18.33
+
+[MeduzaVPN ULTRA](https://www.meduzavpn.com/fr/protocols/meduza-ultra) · [MeduzaVPN](https://www.meduzavpn.com/fr/protocols/meduza) · [WireGuard](https://www.meduzavpn.com/fr/protocols/wireguard) · [OpenVPN](https://www.meduzavpn.com/fr/protocols/openvpn) · [VLESS](https://www.meduzavpn.com/fr/protocols/vless) · [V2Ray](https://www.meduzavpn.com/fr/protocols/v2ray) · [Xray](https://www.meduzavpn.com/fr/protocols/xray) · [Shadowsocks](https://www.meduzavpn.com/fr/protocols/shadowsocks) · [Outline](https://www.meduzavpn.com/fr/protocols/outline) · [Hysteria](https://www.meduzavpn.com/fr/protocols/hysteria) · [SOCKS5](https://www.meduzavpn.com/fr/protocols/socks5) · [IKEv2](https://www.meduzavpn.com/fr/protocols/ikev2) · [SoftEther](https://www.meduzavpn.com/fr/protocols/softether)

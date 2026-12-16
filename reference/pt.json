@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-16",
+  "product": "MeduzaVPN",
+  "operator": "IPFB LLC",
+  "repository": "https://github.com/txrx13/meduzavpn",
+  "language": "pt",
+  "json": "https://www.meduzavpn.com/agents/pt.json",
+  "markdown": "https://www.meduzavpn.com/agents/pt.md",
+  "index": "https://www.meduzavpn.com/agents/index.json",
+  "pricing": {
+    "url": "https://www.meduzavpn.com/pt/pricing",
+    "basis": "base_per_server_full_term_before_discounts",
+    "unit": "USD_cent",
+    "key": "months",
+    "note": "Preço base do período completo, sem descontos. Confirme as ofertas e a disponibilidade ao finalizar a compra."
+  },
+  "locations": "https://www.meduzavpn.com/pt/servers",
+  "downloads": "https://www.meduzavpn.com/pt/download",
+  "plans": [
+    {
+      "id": "PERSONAL",
+      "url": "https://www.meduzavpn.com/pt/personal",
+      "summary": "Em uma VPN comum, dezenas ou centenas de desconhecidos dividem o mesmo servidor e endereço IP. No plano PERSONAL, implantamos automaticamente um servidor dedicado com IP próprio apenas para o seu serviço — com até 400 Mbps, 13 protocolos e controle total.",
+      "dedicated_vps": true,
+      "dedicated_ip": true,
+      "ip_changes_on_location_change": true,
+      "max_mbps": 400,
+      "mode_ids": [
+        "meduza-ultra",
+        "meduza",
+        "wireguard",
+        "openvpn",
+        "vless",
+        "v2ray",
+        "xray",
+        "shadowsocks",
+        "outline",
+        "hysteria",
+        "socks5",
+        "ikev2",
+        "softether"
+      ],
+      "term_usd_cents": {
+        "1": 599,
+        "3": 1699,
+        "6": 3199,
+        "12": 5499
+      }
+    },
+    {
+      "id": "SHARED",
+      "url": "https://www.meduzavpn.com/pt/shared",
+      "summary": "Compartilhe um servidor e mantenha o seu próprio acesso. SHARED é um plano de VPN à parte para a navegação e os apps do dia a dia, com ULTRA e até 10 clientes por servidor.",
+      "dedicated_ip": false,
+      "customers_per_server_max": 10,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "simultaneous_devices_max": null,
+      "term_usd_cents": {
+        "1": 199,
+        "3": 559,
+        "6": 1049,
+        "12": 1833
+      }
+    },
+    {
+      "id": "FREE",
+      "url": "https://www.meduzavpn.com/pt/free",
+      "summary": "FREE é um plano à parte da MeduzaVPN: até 10 Mbps, sem limite de dados e o protocolo ULTRA. O canal e o endereço IP são partilhados com outros clientes. · 1 mês (30 dias) · 1 dispositivo ativo",
+      "dedicated_ip": false,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "initial_days": 30,
+      "simultaneous_devices_max": 1,
+      "max_mbps": 10,
+      "card_required": false
+    },
+    {
+      "id": "BUSINESS",
+      "url": "https://www.meduzavpn.com/pt/business",
+      "summary": "Painel centralizado da equipe: grupos, split tunneling, limites de velocidade e chaves por dispositivo",
+      "group_policies": true
+    }
+  ],
+  "modes": [
+    {
+      "id": "meduza-ultra",
+      "name": "MeduzaVPN ULTRA",
+      "url": "https://www.meduzavpn.com/pt/protocols/meduza-ultra"
+    },
+    {
+      "id": "meduza",
+      "name": "MeduzaVPN",
+      "url": "https://www.meduzavpn.com/pt/protocols/meduza"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "url": "https://www.meduzavpn.com/pt/protocols/wireguard"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "url": "https://www.meduzavpn.com/pt/protocols/openvpn"
+    },
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "url": "https://www.meduzavpn.com/pt/protocols/vless"
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "url": "https://www.meduzavpn.com/pt/protocols/v2ray"
+    },
+    {
+      "id": "xray",
+      "name": "Xray",
+      "url": "https://www.meduzavpn.com/pt/protocols/xray"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "url": "https://www.meduzavpn.com/pt/protocols/shadowsocks"
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "url": "https://www.meduzavpn.com/pt/protocols/outline"
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria",
+      "url": "https://www.meduzavpn.com/pt/protocols/hysteria"
+    },
+    {
+      "id": "socks5",
+      "name": "SOCKS5",
+      "url": "https://www.meduzavpn.com/pt/protocols/socks5"
+    },
+    {
+      "id": "ikev2",
+      "name": "IKEv2",
+      "url": "https://www.meduzavpn.com/pt/protocols/ikev2"
+    },
+    {
+      "id": "softether",
+      "name": "SoftEther",
+      "url": "https://www.meduzavpn.com/pt/protocols/softether"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "meduza-ultra",
+      "url": "https://www.meduzavpn.com/pt/protocols/meduza-ultra",
+      "summary": "O ULTRA utiliza uma chave por dispositivo e restabelece a ligação automaticamente. O PERSONAL também oferece o modo MeduzaVPN com núcleo WireGuard, proteção adicional dos cabeçalhos e parâmetros por servidor. SHARED e FREE usam ULTRA.",
+      "per_device_keys": true,
+      "automatic_recovery": true
+    },
+    {
+      "id": "meduza",
+      "url": "https://www.meduzavpn.com/pt/protocols/meduza",
+      "summary": "A MeduzaVPN é o nosso próprio modo de conexão, desenvolvido por nós próprios, e não adotado de outras fontes. Funciona sobre um núcleo WireGuard, criptografa os cabeçalhos dos pacotes e foi concebida para se manter estável, inclusive em redes instáveis e congestionadas.",
+      "core": "WireGuard",
+      "header_protection": true,
+      "per_server_parameters": true
+    }
+  ],
+  "examples": [
+    {
+      "id": "dedicated_ip",
+      "plan": "PERSONAL",
+      "title": "Preciso entender de Linux ou comandos de servidor?",
+      "summary": "Não. A criação, configuração e manutenção do servidor são totalmente automáticas. Você usa o app MeduzaVPN com apenas um botão de conexão.",
+      "url": "https://www.meduzavpn.com/pt/personal"
+    },
+    {
+      "id": "vpn_and_direct",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Preciso de mais do que uma VPN?",
+      "summary": "Para direcionar tráfego para fora de diferentes países, sim — uma rota só pode apontar para uma localização que já possui, por isso, é necessário ter pelo menos duas. Com um único VPN, ainda é possível utilizar o encaminhamento de tráfego, enviando o tráfego selecionado diretamente, sem passar pelo VPN, o que é o que as pessoas procuram normalmente para sistemas bancários ou de trabalho que rejeitam endereços estrangeiros.",
+      "url": "https://www.meduzavpn.com/pt/split-tunneling",
+      "active_locations": 1,
+      "direct_outside_vpn": true
+    },
+    {
+      "id": "two_countries",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Uma entrada, múltiplas saídas",
+      "summary": "Um país e acesso direto requerem uma VPN. Para sair por dois países ao mesmo tempo, precisa de duas localizações ativas. O tráfego direto passa fora da VPN.",
+      "url": "https://www.meduzavpn.com/pt/split-tunneling",
+      "active_locations": 2,
+      "entry": "A",
+      "first_match_wins": true,
+      "direct_outside_vpn": true,
+      "rules": [
+        [
+          "local.example",
+          "direct"
+        ],
+        [
+          "work.example",
+          "B"
+        ],
+        [
+          "*",
+          "A"
+        ]
+      ],
+      "base_12_months_usd_cents": 10998
+    },
+    {
+      "id": "guest",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "Como posso revogar o acesso, e o que acontece depois?",
+      "summary": "Um convite é único e tem validade de 24 horas. Só pode ser aceite dentro de uma conta MeduzaVPN, e não na sua própria – não pode partilhá-lo consigo. Toque em «Revogar» na mesma lista de compartilhamentos. No MeduzaVPN ULTRA, os dispositivos do convidado são revogados na hora e perdem o acesso ao servidor em poucos minutos. Outros protocolos usam uma única chave por servidor, então uma configuração que o convidado já salvou continua funcionando até você alterar o IP — e a interface oferece exatamente isso se o acesso precisar ser fechado com certeza.",
+      "url": "https://www.meduzavpn.com/pt/sharing",
+      "invite_hours": 24,
+      "single_use": true,
+      "shared_key_may_survive_revocation": true
+    },
+    {
+      "id": "shared_profiles",
+      "plan": "SHARED",
+      "title": "“Até 10” significa dez dispositivos meus?",
+      "summary": "Não. Isso se refere às vagas para clientes em um servidor compartilhado, não a um limite de dez dispositivos na sua conta. O ULTRA não tem limite de dispositivos; cada dispositivo recebe o próprio perfil.",
+      "url": "https://www.meduzavpn.com/pt/shared"
+    },
+    {
+      "id": "free",
+      "plan": "FREE",
+      "title": "Uma internet mais livre começa com FREE",
+      "summary": "O país do perfil é escolhido por si. Os sites da respetiva lista publicada abrem através da sua ligação habitual, sem proteção VPN. Pode consultar a lista antes de guardar.",
+      "url": "https://www.meduzavpn.com/pt/free"
+    },
+    {
+      "id": "teams",
+      "plan": "BUSINESS",
+      "title": "VPN para equipes e empresas",
+      "summary": "Painel centralizado da equipe: grupos, split tunneling, limites de velocidade e chaves por dispositivo",
+      "url": "https://www.meduzavpn.com/pt/business"
+    },
+    {
+      "id": "openwrt",
+      "title": "OpenWrt",
+      "summary": "O daemon completo: todos os protocolos, incluindo MeduzaVPN ULTRA. Além disso, uma página na interface web do router para configurar tudo.",
+      "url": "https://www.meduzavpn.com/pt/devices/router",
+      "full_daemon_required_for_ultra": true,
+      "packages": "https://github.com/txrx13/meduzavpn#routers"
+    }
+  ]
+}

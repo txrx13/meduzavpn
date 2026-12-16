@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-16",
+  "product": "MeduzaVPN",
+  "operator": "IPFB LLC",
+  "repository": "https://github.com/txrx13/meduzavpn",
+  "language": "ur",
+  "json": "https://www.meduzavpn.com/agents/ur.json",
+  "markdown": "https://www.meduzavpn.com/agents/ur.md",
+  "index": "https://www.meduzavpn.com/agents/index.json",
+  "pricing": {
+    "url": "https://www.meduzavpn.com/ur/pricing",
+    "basis": "base_per_server_full_term_before_discounts",
+    "unit": "USD_cent",
+    "key": "months",
+    "note": "رعایت سے پہلے پوری مدت کی بنیادی قیمت۔ آرڈر کے وقت موجودہ پیشکشیں اور دستیابی دیکھیں۔"
+  },
+  "locations": "https://www.meduzavpn.com/ur/servers",
+  "downloads": "https://www.meduzavpn.com/ur/download",
+  "plans": [
+    {
+      "id": "PERSONAL",
+      "url": "https://www.meduzavpn.com/ur/personal",
+      "summary": "عام VPN میں درجنوں یا سینکڑوں اجنبی ایک ہی سرور اور IP ایڈریس شیئر کرتے ہیں۔ PERSONAL میں ہم صرف آپ کی سروس کے لیے الگ سرور اور مخصوص IP خودکار طور پر تیار کرتے ہیں — 400 Mbps تک رفتار، 13 پروٹوکولز اور مکمل کنٹرول کے ساتھ۔",
+      "dedicated_vps": true,
+      "dedicated_ip": true,
+      "ip_changes_on_location_change": true,
+      "max_mbps": 400,
+      "mode_ids": [
+        "meduza-ultra",
+        "meduza",
+        "wireguard",
+        "openvpn",
+        "vless",
+        "v2ray",
+        "xray",
+        "shadowsocks",
+        "outline",
+        "hysteria",
+        "socks5",
+        "ikev2",
+        "softether"
+      ],
+      "term_usd_cents": {
+        "1": 599,
+        "3": 1699,
+        "6": 3199,
+        "12": 5499
+      }
+    },
+    {
+      "id": "SHARED",
+      "url": "https://www.meduzavpn.com/ur/shared",
+      "summary": "سرور شیئر کریں، رسائی اپنی رکھیں۔ SHARED روزمرہ براؤزنگ اور ایپس کے لیے ایک الگ VPN پلان ہے، جس میں ULTRA اور ایک سرور پر زیادہ سے زیادہ 10 صارفین ہوتے ہیں۔",
+      "dedicated_ip": false,
+      "customers_per_server_max": 10,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "simultaneous_devices_max": null,
+      "term_usd_cents": {
+        "1": 199,
+        "3": 559,
+        "6": 1049,
+        "12": 1833
+      }
+    },
+    {
+      "id": "FREE",
+      "url": "https://www.meduzavpn.com/ur/free",
+      "summary": "FREE MeduzaVPN کا الگ پلان ہے: 10 Mbps تک رفتار، ڈیٹا کی کوئی حد نہیں اور ULTRA پروٹوکول۔ آپ چینل اور IP ایڈریس دوسرے صارفین کے ساتھ بانٹتے ہیں۔ · 1 ماہ (30 دن) · 1 فعال ڈیوائس",
+      "dedicated_ip": false,
+      "mode_ids": [
+        "meduza-ultra"
+      ],
+      "initial_days": 30,
+      "simultaneous_devices_max": 1,
+      "max_mbps": 10,
+      "card_required": false
+    },
+    {
+      "id": "BUSINESS",
+      "url": "https://www.meduzavpn.com/ur/business",
+      "summary": "مرکزی ٹیم ورک اسپیس: گروپس، split tunneling، رفتار کی حد اور ہر ڈیوائس کی الگ کلید",
+      "group_policies": true
+    }
+  ],
+  "modes": [
+    {
+      "id": "meduza-ultra",
+      "name": "MeduzaVPN ULTRA",
+      "url": "https://www.meduzavpn.com/ur/protocols/meduza-ultra"
+    },
+    {
+      "id": "meduza",
+      "name": "MeduzaVPN",
+      "url": "https://www.meduzavpn.com/ur/protocols/meduza"
+    },
+    {
+      "id": "wireguard",
+      "name": "WireGuard",
+      "url": "https://www.meduzavpn.com/ur/protocols/wireguard"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "url": "https://www.meduzavpn.com/ur/protocols/openvpn"
+    },
+    {
+      "id": "vless",
+      "name": "VLESS",
+      "url": "https://www.meduzavpn.com/ur/protocols/vless"
+    },
+    {
+      "id": "v2ray",
+      "name": "V2Ray",
+      "url": "https://www.meduzavpn.com/ur/protocols/v2ray"
+    },
+    {
+      "id": "xray",
+      "name": "Xray",
+      "url": "https://www.meduzavpn.com/ur/protocols/xray"
+    },
+    {
+      "id": "shadowsocks",
+      "name": "Shadowsocks",
+      "url": "https://www.meduzavpn.com/ur/protocols/shadowsocks"
+    },
+    {
+      "id": "outline",
+      "name": "Outline",
+      "url": "https://www.meduzavpn.com/ur/protocols/outline"
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria",
+      "url": "https://www.meduzavpn.com/ur/protocols/hysteria"
+    },
+    {
+      "id": "socks5",
+      "name": "SOCKS5",
+      "url": "https://www.meduzavpn.com/ur/protocols/socks5"
+    },
+    {
+      "id": "ikev2",
+      "name": "IKEv2",
+      "url": "https://www.meduzavpn.com/ur/protocols/ikev2"
+    },
+    {
+      "id": "softether",
+      "name": "SoftEther",
+      "url": "https://www.meduzavpn.com/ur/protocols/softether"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "meduza-ultra",
+      "url": "https://www.meduzavpn.com/ur/protocols/meduza-ultra",
+      "summary": "ULTRA ہر آلے کے لیے الگ کلید استعمال کرتا ہے اور خودکار طور پر دوبارہ جڑ جاتا ہے۔ PERSONAL میں WireGuard پر مبنی MeduzaVPN موڈ بھی ہے جس میں پیکٹ ہیڈر کا اضافی تحفظ اور ہر سرور کی الگ ترتیبات ہیں۔ SHARED اور FREE میں ULTRA استعمال ہوتا ہے۔",
+      "per_device_keys": true,
+      "automatic_recovery": true
+    },
+    {
+      "id": "meduza",
+      "url": "https://www.meduzavpn.com/ur/protocols/meduza",
+      "summary": "MeduzaVPN ہمارا اپنا کنکشن موڈ ہے، کہیں اور سے اپنانے کی بجائے خود تیار کیا۔ یہ WireGuard کی بنیاد پر چلتا ہے، پیکٹ ہیڈرز کو انکرپٹ کرتا ہے اور مستحکم رہنے کے لیے بنا ہے، غیر مستحکم اور مصروف نیٹ ورکس پر بھی۔",
+      "core": "WireGuard",
+      "header_protection": true,
+      "per_server_parameters": true
+    }
+  ],
+  "examples": [
+    {
+      "id": "dedicated_ip",
+      "plan": "PERSONAL",
+      "title": "کیا سرور سیٹ اپ کرنے کے لیے تکنیکی مہارت یا Linux کمانڈز کی ضرورت ہے؟",
+      "summary": "نہیں۔ سرور کی تیاری، کنفیگریشن اور دیکھ بھال مکمل طور پر خودکار ہے۔ آپ MeduzaVPN ایپ کو صرف ایک بٹن سے استعمال کرتے ہیں۔",
+      "url": "https://www.meduzavpn.com/ur/personal"
+    },
+    {
+      "id": "vpn_and_direct",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "کیا مجھے ایک سے زیادہ VPN درکار ہیں؟",
+      "summary": "مختلف ممالک سے ٹریفک نکالنے کے لیے ہاں — راستہ صرف اپنے موجودہ مقام کی طرف ہو سکتا ہے، اس لیے کم از کم دو چاہیے۔ ایک VPN سے بھی منتخب ٹریفک براہ راست، VPN سے باہر، بھیج سکتے ہیں؛ بینکنگ یا کام کے غیر ملکی ایڈریس مسترد کرنے والے نظاموں کے لیے عموماً یہی مطلوب ہے۔",
+      "url": "https://www.meduzavpn.com/ur/split-tunneling",
+      "active_locations": 1,
+      "direct_outside_vpn": true
+    },
+    {
+      "id": "two_countries",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "ایک داخلہ، متعدد خروج",
+      "summary": "ایک ملک اور براہ راست رسائی کے لیے ایک VPN کافی ہے۔ بیک وقت دو ممالک کے لیے دو فعال مقامات درکار ہیں۔ براہ راست ٹریفک VPN سے نہیں گزرتی۔",
+      "url": "https://www.meduzavpn.com/ur/split-tunneling",
+      "active_locations": 2,
+      "entry": "A",
+      "first_match_wins": true,
+      "direct_outside_vpn": true,
+      "rules": [
+        [
+          "local.example",
+          "direct"
+        ],
+        [
+          "work.example",
+          "B"
+        ],
+        [
+          "*",
+          "A"
+        ]
+      ],
+      "base_12_months_usd_cents": 10998
+    },
+    {
+      "id": "guest",
+      "plan": "PERSONAL",
+      "mode": "meduza-ultra",
+      "title": "رسائی کیسے منسوخ کروں، اور پھر کیا ہوگا؟",
+      "summary": "دعوت ایک بار استعمال ہوتی ہے اور 24 گھنٹے رہتی ہے۔ صرف MeduzaVPN اکاؤنٹ میں قبول ہو سکتی ہے، اپنے اکاؤنٹ میں نہیں — خود سے شیئر نہیں کر سکتے۔ اسی شیئر فہرست میں منسوخ کریں دبائیں۔ MeduzaVPN ULTRA میں مہمان کی ڈیوائسز فوراً منسوخ ہو جاتی ہیں اور چند منٹ میں سرور تک رسائی کھو دیتی ہیں۔ دوسرے پروٹوکولز کی فی سرور مشترکہ کلید ہے، اس لیے مہمان کی محفوظ کنفیگریشن IP بدلنے تک چلتی ہے — یقینی طور پر رسائی بند کرنی ہو تو انٹرفیس یہی آپشن دیتا ہے۔",
+      "url": "https://www.meduzavpn.com/ur/sharing",
+      "invite_hours": 24,
+      "single_use": true,
+      "shared_key_may_survive_revocation": true
+    },
+    {
+      "id": "shared_profiles",
+      "plan": "SHARED",
+      "title": "کیا «زیادہ سے زیادہ 10» کا مطلب میری دس ڈیوائسز ہے؟",
+      "summary": "نہیں۔ اس سے مراد ایک مشترکہ سرور پر صارفین کی جگہیں ہیں، آپ کے اکاؤنٹ پر دس ڈیوائسز کی حد نہیں۔ ULTRA میں ڈیوائسز کی تعداد کی کوئی حد نہیں؛ ہر ڈیوائس کو اپنا پروفائل ملتا ہے۔",
+      "url": "https://www.meduzavpn.com/ur/shared"
+    },
+    {
+      "id": "free",
+      "plan": "FREE",
+      "title": "زیادہ آزاد انٹرنیٹ FREE سے شروع ہوتا ہے",
+      "summary": "پروفائل کا ملک آپ خود منتخب کرتے ہیں۔ اس کی شائع شدہ فہرست والی ویب سائٹس آپ کے معمول کے کنکشن سے کھلتی ہیں، VPN کے تحفظ کے بغیر۔ محفوظ کرنے سے پہلے فہرست دیکھی جا سکتی ہے۔",
+      "url": "https://www.meduzavpn.com/ur/free"
+    },
+    {
+      "id": "teams",
+      "plan": "BUSINESS",
+      "title": "ٹیموں اور کمپنیوں کے لیے VPN",
+      "summary": "مرکزی ٹیم ورک اسپیس: گروپس، split tunneling، رفتار کی حد اور ہر ڈیوائس کی الگ کلید",
+      "url": "https://www.meduzavpn.com/ur/business"
+    },
+    {
+      "id": "openwrt",
+      "title": "OpenWrt",
+      "summary": "مکمل ڈیمَن: ہر پروٹوکول، MeduzaVPN ULTRA سمیت۔ ساتھ راؤٹر کے ویب انٹرفیس میں سب ترتیب دینے کا صفحہ۔",
+      "url": "https://www.meduzavpn.com/ur/devices/router",
+      "full_daemon_required_for_ultra": true,
+      "packages": "https://github.com/txrx13/meduzavpn#routers"
+    }
+  ]
+}
