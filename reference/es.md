@@ -2,6 +2,30 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/es.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [¿Cómo mantengo una IP para el trabajo?](https://www.meduzavpn.com/es/personal#work-ip)
+
+Con MeduzaVPN PERSONAL, tu empresa puede autorizar la IP pública dedicada del servidor VPN gestionado. No tienes que administrar Linux. Comprueba la IP de salida de la ruta de trabajo. Si trasladas el servidor a otro país, la IP cambia y hay que actualizar la lista.
+
+## [¿Cómo accedo a dos sitios desde países distintos a la vez?](https://www.meduzavpn.com/es/split-tunneling#two-countries)
+
+En MeduzaVPN ULTRA, conéctate a Alemania y dirige el dominio del trabajo por los Países Bajos. Deja Alemania como salida predeterminada. Ambas ubicaciones deben estar activas. Un sitio local puede salir por Direct fuera de la VPN sin un tercer servidor. Pon primero las reglas específicas, guarda y vuelve a conectarte.
+
+## [¿Cómo comparto la VPN con mi familia sin dar mi contraseña?](https://www.meduzavpn.com/es/sharing#guest-access)
+
+Envía una invitación de un solo uso para un servidor MeduzaVPN. El invitado tiene 24 horas para aceptarla en su cuenta. Al revocar el acceso, sus dispositivos ULTRA se desconectan en minutos. Para invalidar un perfil guardado con clave compartida, cambia la IP del servidor y actualiza las listas de IP permitidas.
+
+## [¿Qué paquete de OpenWrt necesita mi router?](https://www.meduzavpn.com/es/devices/router#openwrt)
+
+En OpenWrt 24.10 con opkg, comprueba la plataforma y la arquitectura del paquete. El tamaño incluye el cliente completo de MeduzaVPN con ULTRA y el panel LuCI. Reserva espacio para dependencias y actualizaciones. La versión Lite no incluye ULTRA.
+
+**OpenWrt 24.10 · 1.2.95-r382 · LuCI** · [Fuente](https://www.meduzavpn.com/download/openwrt/Packages) · 2026-12-16
+
+- x86/64 · x86_64 · Tamaño instalado 42.9 MiB
+- mediatek/filogic · aarch64_cortex-a53 · Tamaño instalado 40.0 MiB
+- ramips/mt7621 · mipsel_24kc · Tamaño instalado 46.0 MiB
+
+Usa la CLI en Linux sin entorno gráfico. Apple TV tiene su propia app para tvOS. [Linux CLI](https://www.meduzavpn.com/es/devices/linux) · [Apple TV](https://www.meduzavpn.com/es/devices/apple-tv)
+
 ## [Comparativa de protocolos](https://www.meduzavpn.com/es/benchmarks)
 
 En esta prueba en Linux, WireGuard obtuvo la mediana más baja de tiempo hasta la primera respuesta. ULTRA v1 registró la mayor velocidad mediana al descargar 1 MiB y el menor tiempo mediano de recuperación. Con un 2% de pérdida, WireGuard superó una vez el límite de 10 s. Los intervalos del 95% de la velocidad mediana de ULTRA y MeduzaVPN se solapan en ese escenario. No se ha establecido una ventaja constante entre ambos. Prueba propia de laboratorio con transferencias cortas. Las redes móviles, los cambios de Wi-Fi y las descargas largas pueden dar resultados distintos. No medimos la velocidad máxima. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)

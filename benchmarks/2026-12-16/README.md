@@ -27,3 +27,5 @@ At 2% loss, one WireGuard attempt exceeded the 10 s first-reply limit. The 95% i
 [اردو](ur.md) · [پروٹوکول کا موازنہ](https://www.meduzavpn.com/ur/benchmarks)
 
 [العربية](ar.md) · [مقارنة البروتوكولات](https://www.meduzavpn.com/ar/benchmarks)
+
+[Speed and recovery thresholds](thresholds.csv) · [Linux and router CPU architectures](architectures.json) · [Analysis in English](en.md) · [Анализ на русском](ru.md)

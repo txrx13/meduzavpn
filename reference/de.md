@@ -2,6 +2,30 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/de.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [Wie nutze ich eine feste IP für die Arbeit?](https://www.meduzavpn.com/de/personal#work-ip)
+
+Mit MeduzaVPN PERSONAL kann die IT die dedizierte öffentliche IP des verwalteten VPN-Servers freigeben. Sie müssen Linux nicht selbst betreuen. Prüfen Sie die Ausgangs-IP der Arbeitsroute. Bei einem Länderwechsel ändert sich die Server-IP und die Freigabe muss aktualisiert werden.
+
+## [Wie verwende ich für zwei Websites gleichzeitig verschiedene Länder?](https://www.meduzavpn.com/de/split-tunneling#two-countries)
+
+Verbinden Sie sich in MeduzaVPN ULTRA mit Deutschland und leiten Sie die Arbeitsdomain über die Niederlande. Deutschland bleibt der Standardausgang. Beide Standorte müssen aktiv sein. Eine lokale Website kann ohne dritten Server per Direct am VPN vorbeilaufen. Setzen Sie spezifische Regeln zuerst, speichern Sie und verbinden Sie sich erneut.
+
+## [Wie teile ich das VPN mit der Familie ohne mein Passwort?](https://www.meduzavpn.com/de/sharing#guest-access)
+
+Senden Sie eine einmalige Einladung für einen MeduzaVPN-Server. Der Gast hat 24 Stunden, um sie im eigenen Konto anzunehmen. Nach dem Widerruf werden seine ULTRA-Geräte innerhalb weniger Minuten getrennt. Um ein gespeichertes Profil mit gemeinsamem Schlüssel zu sperren, ändern Sie die Server-IP und aktualisieren Sie die IP-Freigaben.
+
+## [Welches OpenWrt-Paket passt zu meinem Router?](https://www.meduzavpn.com/de/devices/router#openwrt)
+
+Prüfen Sie bei OpenWrt 24.10 mit opkg die Zielplattform und die Paketarchitektur. Die Größe umfasst den vollständigen MeduzaVPN-Client mit ULTRA und die LuCI-Oberfläche. Abhängigkeiten und Updates brauchen zusätzlichen Platz. Lite enthält kein ULTRA.
+
+**OpenWrt 24.10 · 1.2.95-r382 · LuCI** · [Quelle](https://www.meduzavpn.com/download/openwrt/Packages) · 2026-12-16
+
+- x86/64 · x86_64 · Installierte Größe 42.9 MiB
+- mediatek/filogic · aarch64_cortex-a53 · Installierte Größe 40.0 MiB
+- ramips/mt7621 · mipsel_24kc · Installierte Größe 46.0 MiB
+
+Für Linux ohne grafische Oberfläche gibt es die CLI. Apple TV hat eine eigene tvOS-App. [Linux CLI](https://www.meduzavpn.com/de/devices/linux) · [Apple TV](https://www.meduzavpn.com/de/devices/apple-tv)
+
 ## [Protokollvergleich](https://www.meduzavpn.com/de/benchmarks)
 
 Im Linux-Test hatte WireGuard die kürzeste mediane Zeit bis zur ersten Antwort. ULTRA v1 erreichte beim Download von 1 MiB die höchste mediane Datenrate und die kürzeste mediane Erholungszeit. Bei 2 % Verlust überschritt WireGuard einmal die Frist von 10 s. Die 95-%-Intervalle für den medianen Durchsatz von ULTRA und MeduzaVPN überlappen sich hier. Ein dauerhafter Vorteil gegenüber dem jeweils anderen ist damit nicht belegt. Eigener Labortest mit kurzen Übertragungen. Mobilfunk, WLAN-Wechsel und lange Downloads können andere Ergebnisse liefern. Die Spitzengeschwindigkeit wurde nicht gemessen. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)

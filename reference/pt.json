@@ -23,6 +23,80 @@
     "key": "months",
     "note": "Preço base do período completo, sem descontos. Confirme as ofertas e a disponibilidade ao finalizar a compra."
   },
+  "practical_answers": [
+    {
+      "id": "ip",
+      "question": "Como manter um IP para trabalhar?",
+      "answer": "Com o MeduzaVPN PERSONAL, a empresa pode autorizar o IP público dedicado do servidor VPN gerenciado. Você não precisa administrar o Linux. Confirme o IP de saída na rota de trabalho. Se mudar o servidor de país, o IP muda e a lista deve ser atualizada.",
+      "url": "https://www.meduzavpn.com/pt/personal#work-ip"
+    },
+    {
+      "id": "routes",
+      "question": "Como acessar dois sites por países diferentes ao mesmo tempo?",
+      "answer": "No MeduzaVPN ULTRA, conecte-se à Alemanha e direcione o domínio de trabalho pelos Países Baixos. Deixe a Alemanha como saída padrão. Os dois locais precisam estar ativos. Um site local pode usar Direct fora da VPN sem um terceiro servidor. Coloque as regras específicas primeiro, salve e reconecte.",
+      "url": "https://www.meduzavpn.com/pt/split-tunneling#two-countries"
+    },
+    {
+      "id": "guest",
+      "question": "Como compartilhar a VPN com a família sem passar a senha?",
+      "answer": "Envie um convite de uso único para um servidor MeduzaVPN. A pessoa tem 24 horas para aceitar na própria conta. Ao revogar o acesso, os dispositivos ULTRA dela são desconectados em minutos. Para invalidar um perfil salvo com chave compartilhada, altere o IP do servidor e atualize as listas de IPs permitidos.",
+      "url": "https://www.meduzavpn.com/pt/sharing#guest-access"
+    },
+    {
+      "id": "router",
+      "question": "Qual pacote OpenWrt serve para o meu roteador?",
+      "answer": "No OpenWrt 24.10 com opkg, confira a plataforma e a arquitetura do pacote. O tamanho inclui o cliente completo MeduzaVPN com ULTRA e o painel LuCI. Reserve espaço para dependências e atualizações. A versão Lite não tem ULTRA.",
+      "url": "https://www.meduzavpn.com/pt/devices/router#openwrt"
+    }
+  ],
+  "openwrt": {
+    "version": "1.2.95-r382",
+    "checked": "2026-12-16",
+    "firmware": "24.10",
+    "format": "ipk",
+    "source": "https://www.meduzavpn.com/download/openwrt/Packages",
+    "luci": {
+      "filename": "luci-app-meduzavpn.ipk",
+      "arch": "all",
+      "installed_bytes": 81920,
+      "download_bytes": 23908,
+      "sha256": "6beba310db071df2e7619ff8a4bf90e98b116dd66e3f99ff39f6fceb475f1de5"
+    },
+    "targets": [
+      {
+        "filename": "meduzavpn-x86-64.ipk",
+        "arch": "x86_64",
+        "installed_bytes": 44840960,
+        "download_bytes": 16949290,
+        "sha256": "77e17b54b3cbe0f31d69e9cd05b213d007c6ab36de8ecb2690f1fb8f8d9da0cd",
+        "target": "x86/64",
+        "with_luci_bytes": 44922880
+      },
+      {
+        "filename": "meduzavpn-mediatek-filogic.ipk",
+        "arch": "aarch64_cortex-a53",
+        "installed_bytes": 41850880,
+        "download_bytes": 15294214,
+        "sha256": "f1f243d64605cfc1dc5594e06e1423235e98ac3533a990c47b96a57908f467fc",
+        "target": "mediatek/filogic",
+        "with_luci_bytes": 41932800
+      },
+      {
+        "filename": "meduzavpn-ramips-mt7621.ipk",
+        "arch": "mipsel_24kc",
+        "installed_bytes": 48076800,
+        "download_bytes": 15184555,
+        "sha256": "817327c9ca027dd3bb076bb53f1befacec230118e714d70ad3bd902dd9c7c8cd",
+        "target": "ramips/mt7621",
+        "with_luci_bytes": 48158720
+      }
+    ]
+  },
+  "clients": {
+    "summary": "Use a CLI no Linux sem interface gráfica. A Apple TV tem um app próprio para tvOS.",
+    "linux_cli": "https://www.meduzavpn.com/pt/devices/linux",
+    "apple_tv": "https://www.meduzavpn.com/pt/devices/apple-tv"
+  },
   "locations": "https://www.meduzavpn.com/pt/servers",
   "downloads": "https://www.meduzavpn.com/pt/download",
   "plans": [

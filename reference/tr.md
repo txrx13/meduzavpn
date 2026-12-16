@@ -2,6 +2,30 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/tr.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [İş için tek bir IP adresini nasıl kullanırım?](https://www.meduzavpn.com/tr/personal#work-ip)
+
+MeduzaVPN PERSONAL ile şirketiniz yönetilen VPN sunucusunun özel genel IP adresini izin listesine ekleyebilir. Linux yönetimiyle uğraşmazsınız. Önce iş trafiğinin çıkış IP adresini kontrol edin. Sunucuyu başka bir ülkeye taşırsanız IP değişir ve listeyi güncellemeniz gerekir.
+
+## [İki siteye aynı anda farklı ülkelerden nasıl bağlanırım?](https://www.meduzavpn.com/tr/split-tunneling#two-countries)
+
+MeduzaVPN ULTRA ile Almanya’ya bağlanın ve iş alan adını Hollanda üzerinden yönlendirin. Varsayılan çıkış Almanya olsun. İki konum da etkin olmalı. Yerel bir site üçüncü sunucu olmadan Direct ile VPN dışında kalabilir. Özel kuralları üste alın, kaydedin ve yeniden bağlanın.
+
+## [Şifremi vermeden ailemle VPN’i nasıl paylaşırım?](https://www.meduzavpn.com/tr/sharing#guest-access)
+
+Bir MeduzaVPN sunucusu için tek kullanımlık davet gönderin. Yakınınız daveti 24 saat içinde kendi hesabından kabul eder. Erişimi iptal edince ULTRA cihazlarının bağlantısı birkaç dakika içinde kesilir. Ortak anahtarla kaydedilen profili geçersiz kılmak için sunucu IP adresini değiştirin ve IP izin listelerini güncelleyin.
+
+## [Yönlendiricime hangi OpenWrt paketi uygun?](https://www.meduzavpn.com/tr/devices/router#openwrt)
+
+opkg kullanan OpenWrt 24.10 için hedefi ve paket mimarisini karşılaştırın. Boyutlara ULTRA içeren tam MeduzaVPN istemcisi ve LuCI paneli dahildir. Bağımlılıklar ve güncellemeler için ek alan gerekir. Lite sürümünde ULTRA yoktur.
+
+**OpenWrt 24.10 · 1.2.95-r382 · LuCI** · [Kaynak](https://www.meduzavpn.com/download/openwrt/Packages) · 2026-12-16
+
+- x86/64 · x86_64 · Kurulu boyut 42.9 MiB
+- mediatek/filogic · aarch64_cortex-a53 · Kurulu boyut 40.0 MiB
+- ramips/mt7621 · mipsel_24kc · Kurulu boyut 46.0 MiB
+
+Grafik arayüzü olmayan Linux sistemlerinde CLI kullanın. Apple TV için ayrı bir tvOS uygulaması vardır. [Linux CLI](https://www.meduzavpn.com/tr/devices/linux) · [Apple TV](https://www.meduzavpn.com/tr/devices/apple-tv)
+
 ## [Protokol karşılaştırması](https://www.meduzavpn.com/tr/benchmarks)
 
 Bu Linux testinde ilk yanıta kadar geçen sürenin medyanı WireGuard’da en düşüktü. ULTRA v1, 1 MiB indirmede en yüksek medyan hıza ve en kısa medyan toparlanma süresine ulaştı. %2 kayıpta WireGuard bir kez 10 saniye içinde yanıt vermedi. Bu koşulda ULTRA ve MeduzaVPN’in medyan hızları için %95 aralıkları örtüşüyor. İkisinden birinin sürekli üstün olduğu gösterilemedi. Kısa aktarımları kendi laboratuvarımızda test ettik. Mobil ağlarda, Wi-Fi değişimlerinde ve uzun indirmelerde sonuçlar değişebilir. En yüksek hızı ölçmedik. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)

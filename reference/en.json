@@ -23,6 +23,80 @@
     "key": "months",
     "note": "Base price for the full term, before discounts. Check current offers and availability at checkout."
   },
+  "practical_answers": [
+    {
+      "id": "ip",
+      "question": "How do I keep one IP for work?",
+      "answer": "With MeduzaVPN PERSONAL, your employer can allow the dedicated public IP of a managed VPN server. You do not have to maintain Linux. Check the exit IP on the work route before adding it. Moving the server to another country changes the IP, so update the allowlist.",
+      "url": "https://www.meduzavpn.com/personal#work-ip"
+    },
+    {
+      "id": "routes",
+      "question": "How can two sites see different countries at once?",
+      "answer": "In MeduzaVPN ULTRA, connect to Germany and route the work domain through the Netherlands. Keep Germany as the default exit. Both locations must be active. A local site can go Direct outside the VPN without a third server. Put specific rules first, save and reconnect.",
+      "url": "https://www.meduzavpn.com/split-tunneling#two-countries"
+    },
+    {
+      "id": "guest",
+      "question": "How can I share a VPN without sharing my password?",
+      "answer": "Send a single-use invitation for one MeduzaVPN server. A family member has 24 hours to accept in their own account. Revoking access disconnects their ULTRA devices within minutes. If they saved a profile with a shared key, change the server IP to invalidate it. Update any IP allowlists too.",
+      "url": "https://www.meduzavpn.com/sharing#guest-access"
+    },
+    {
+      "id": "router",
+      "question": "Which OpenWrt package fits my router?",
+      "answer": "For OpenWrt 24.10 with opkg, match the target and package architecture. The sizes below include the full MeduzaVPN client with ULTRA and the LuCI panel. Dependencies and an upgrade need extra room. The Lite daemon lacks ULTRA.",
+      "url": "https://www.meduzavpn.com/devices/router#openwrt"
+    }
+  ],
+  "openwrt": {
+    "version": "1.2.95-r382",
+    "checked": "2026-12-16",
+    "firmware": "24.10",
+    "format": "ipk",
+    "source": "https://www.meduzavpn.com/download/openwrt/Packages",
+    "luci": {
+      "filename": "luci-app-meduzavpn.ipk",
+      "arch": "all",
+      "installed_bytes": 81920,
+      "download_bytes": 23908,
+      "sha256": "6beba310db071df2e7619ff8a4bf90e98b116dd66e3f99ff39f6fceb475f1de5"
+    },
+    "targets": [
+      {
+        "filename": "meduzavpn-x86-64.ipk",
+        "arch": "x86_64",
+        "installed_bytes": 44840960,
+        "download_bytes": 16949290,
+        "sha256": "77e17b54b3cbe0f31d69e9cd05b213d007c6ab36de8ecb2690f1fb8f8d9da0cd",
+        "target": "x86/64",
+        "with_luci_bytes": 44922880
+      },
+      {
+        "filename": "meduzavpn-mediatek-filogic.ipk",
+        "arch": "aarch64_cortex-a53",
+        "installed_bytes": 41850880,
+        "download_bytes": 15294214,
+        "sha256": "f1f243d64605cfc1dc5594e06e1423235e98ac3533a990c47b96a57908f467fc",
+        "target": "mediatek/filogic",
+        "with_luci_bytes": 41932800
+      },
+      {
+        "filename": "meduzavpn-ramips-mt7621.ipk",
+        "arch": "mipsel_24kc",
+        "installed_bytes": 48076800,
+        "download_bytes": 15184555,
+        "sha256": "817327c9ca027dd3bb076bb53f1befacec230118e714d70ad3bd902dd9c7c8cd",
+        "target": "ramips/mt7621",
+        "with_luci_bytes": 48158720
+      }
+    ]
+  },
+  "clients": {
+    "summary": "For a headless Linux machine, use the CLI. Apple TV has its own tvOS app.",
+    "linux_cli": "https://www.meduzavpn.com/devices/linux",
+    "apple_tv": "https://www.meduzavpn.com/devices/apple-tv"
+  },
   "locations": "https://www.meduzavpn.com/servers",
   "downloads": "https://www.meduzavpn.com/download",
   "plans": [

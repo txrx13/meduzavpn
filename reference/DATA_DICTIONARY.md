@@ -29,3 +29,9 @@ The website and the release repository publish the same reviewed snapshot in 12 
 The [build 170 release notes](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.24-170) report ten downloads near 188–189 Mbps on a controlled 200 Mbps fixture. Device verification was still pending. This historical result cannot establish performance for current devices, carriers or competing protocols.
 
 For comparable future reports, record the exact build, operating system, route, baseline capacity, loss and delay. Alternate modes on the same path for at least 30 trials per condition. Report attempts, successes, failures, median throughput, median and p95 time to recover after the same interruption, and uncertainty. Publish aggregate results and disclose exclusions. For synthetic trials, include anonymous measurements without credentials or network addresses.
+
+## Linked answers and package sizes
+
+- `practical_answers` provides localized questions, answers and stable page fragments for work IPs, two simultaneous exits, guest access and OpenWrt.
+- `openwrt` is a dated snapshot of the 24.10 opkg feed. Each target includes a package architecture, filename, SHA-256, download size and installed size. All sizes are bytes. Add the LuCI package once to get `with_luci_bytes`. Dependencies, upgrade space and firmware compatibility must be checked separately. Compare version and filename before using any checksum.
+- `clients` links to the Linux CLI and Apple TV clients. These links do not imply identical features on every platform.

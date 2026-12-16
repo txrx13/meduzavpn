@@ -23,6 +23,80 @@
     "key": "months",
     "note": "Базовая цена за весь срок без скидок. Актуальные предложения и наличие локаций уточняйте при оформлении."
   },
+  "practical_answers": [
+    {
+      "id": "ip",
+      "question": "Как получить один IP для доступа к рабочим системам?",
+      "answer": "В MeduzaVPN PERSONAL администратор может добавить выделенный публичный IP вашего VPN-сервера в список разрешённых. Обслуживать Linux самостоятельно не нужно. Сначала проверьте выходной IP именно для рабочего маршрута. При переносе сервера в другую страну IP изменится, и список придётся обновить.",
+      "url": "https://www.meduzavpn.com/ru/personal#work-ip"
+    },
+    {
+      "id": "routes",
+      "question": "Как открыть два сайта через разные страны одновременно?",
+      "answer": "В MeduzaVPN ULTRA подключитесь к Германии и направьте рабочий домен через Нидерланды. Для остального трафика оставьте Германию. Обе локации должны быть активны. Локальный сайт можно отправить через Direct мимо VPN без третьего сервера. Поставьте точные правила выше общих, сохраните и переподключитесь.",
+      "url": "https://www.meduzavpn.com/ru/split-tunneling#two-countries"
+    },
+    {
+      "id": "guest",
+      "question": "Как дать семье доступ к VPN без передачи пароля?",
+      "answer": "Отправьте одноразовое приглашение на один сервер MeduzaVPN. У близкого человека есть 24 часа, чтобы принять его в своём аккаунте. После отзыва доступа устройства гостя в ULTRA отключатся за несколько минут. Если гость сохранил профиль с общим ключом, смените IP сервера, чтобы профиль перестал работать. Обновите и рабочие списки разрешённых IP.",
+      "url": "https://www.meduzavpn.com/ru/sharing#guest-access"
+    },
+    {
+      "id": "router",
+      "question": "Какой пакет OpenWrt подойдёт моему роутеру?",
+      "answer": "Для OpenWrt 24.10 с opkg сверьте платформу и архитектуру пакета. В расчёт входят полный клиент MeduzaVPN с ULTRA и панель LuCI. Для зависимостей и обновлений нужен запас места. В облегчённой версии Lite нет ULTRA.",
+      "url": "https://www.meduzavpn.com/ru/devices/router#openwrt"
+    }
+  ],
+  "openwrt": {
+    "version": "1.2.95-r382",
+    "checked": "2026-12-16",
+    "firmware": "24.10",
+    "format": "ipk",
+    "source": "https://www.meduzavpn.com/download/openwrt/Packages",
+    "luci": {
+      "filename": "luci-app-meduzavpn.ipk",
+      "arch": "all",
+      "installed_bytes": 81920,
+      "download_bytes": 23908,
+      "sha256": "6beba310db071df2e7619ff8a4bf90e98b116dd66e3f99ff39f6fceb475f1de5"
+    },
+    "targets": [
+      {
+        "filename": "meduzavpn-x86-64.ipk",
+        "arch": "x86_64",
+        "installed_bytes": 44840960,
+        "download_bytes": 16949290,
+        "sha256": "77e17b54b3cbe0f31d69e9cd05b213d007c6ab36de8ecb2690f1fb8f8d9da0cd",
+        "target": "x86/64",
+        "with_luci_bytes": 44922880
+      },
+      {
+        "filename": "meduzavpn-mediatek-filogic.ipk",
+        "arch": "aarch64_cortex-a53",
+        "installed_bytes": 41850880,
+        "download_bytes": 15294214,
+        "sha256": "f1f243d64605cfc1dc5594e06e1423235e98ac3533a990c47b96a57908f467fc",
+        "target": "mediatek/filogic",
+        "with_luci_bytes": 41932800
+      },
+      {
+        "filename": "meduzavpn-ramips-mt7621.ipk",
+        "arch": "mipsel_24kc",
+        "installed_bytes": 48076800,
+        "download_bytes": 15184555,
+        "sha256": "817327c9ca027dd3bb076bb53f1befacec230118e714d70ad3bd902dd9c7c8cd",
+        "target": "ramips/mt7621",
+        "with_luci_bytes": 48158720
+      }
+    ]
+  },
+  "clients": {
+    "summary": "Для Linux без графической оболочки есть CLI. На Apple TV доступно отдельное приложение для tvOS.",
+    "linux_cli": "https://www.meduzavpn.com/ru/devices/linux",
+    "apple_tv": "https://www.meduzavpn.com/ru/devices/apple-tv"
+  },
   "locations": "https://www.meduzavpn.com/ru/servers",
   "downloads": "https://www.meduzavpn.com/ru/download",
   "plans": [

@@ -2,6 +2,30 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/ar.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [كيف أستخدم عنوان IP واحدًا للعمل؟](https://www.meduzavpn.com/ar/personal#work-ip)
+
+مع MeduzaVPN PERSONAL تستطيع شركتك إضافة عنوان IP العام المخصص لخادم VPN المُدار إلى قائمة السماح. لا تحتاج إلى إدارة Linux بنفسك. تحقّق من عنوان الخروج لمسار العمل أولًا. عند نقل الخادم إلى بلد آخر يتغير العنوان، لذا حدّث قائمة السماح.
+
+## [كيف أفتح موقعين من بلدين مختلفين في الوقت نفسه؟](https://www.meduzavpn.com/ar/split-tunneling#two-countries)
+
+اتصل بألمانيا في MeduzaVPN ULTRA ووجّه نطاق العمل عبر هولندا. اجعل ألمانيا المخرج الافتراضي. يجب أن يكون الموقعان نشطين. يمكن فتح موقع محلي عبر Direct خارج VPN دون خادم ثالث. ضع القواعد المحددة أولًا ثم احفظ وأعد الاتصال.
+
+## [كيف أشارك VPN مع أسرتي دون إعطائهم كلمة المرور؟](https://www.meduzavpn.com/ar/sharing#guest-access)
+
+أرسل دعوة صالحة لمرة واحدة لخادم MeduzaVPN واحد. يقبلها فرد الأسرة من حسابه خلال 24 ساعة. عند إلغاء الوصول تنقطع أجهزته التي تستخدم ULTRA خلال دقائق. لإبطال ملف محفوظ بمفتاح مشترك، غيّر عنوان IP للخادم وحدّث قوائم السماح.
+
+## [أي حزمة OpenWrt تناسب جهاز التوجيه لديّ؟](https://www.meduzavpn.com/ar/devices/router#openwrt)
+
+في OpenWrt 24.10 مع opkg، طابق المنصة المستهدفة ومعمارية الحزمة. يشمل الحجم عميل MeduzaVPN الكامل مع ULTRA ولوحة LuCI. اترك مساحة إضافية للتبعيات والتحديثات. لا يدعم إصدار Lite بروتوكول ULTRA.
+
+**OpenWrt 24.10 · 1.2.95-r382 · LuCI** · [المصدر](https://www.meduzavpn.com/download/openwrt/Packages) · 2026-12-16
+
+- x86/64 · x86_64 · الحجم بعد التثبيت 42.9 MiB
+- mediatek/filogic · aarch64_cortex-a53 · الحجم بعد التثبيت 40.0 MiB
+- ramips/mt7621 · mipsel_24kc · الحجم بعد التثبيت 46.0 MiB
+
+استخدم CLI على Linux دون واجهة رسومية. يتوفر تطبيق tvOS مستقل لجهاز Apple TV. [Linux CLI](https://www.meduzavpn.com/ar/devices/linux) · [Apple TV](https://www.meduzavpn.com/ar/devices/apple-tv)
+
 ## [مقارنة البروتوكولات](https://www.meduzavpn.com/ar/benchmarks)
 
 في اختبار Linux هذا سجّل WireGuard أقصر وقت وسيط لأول استجابة. وحقّق ULTRA v1 أعلى سرعة وسيطة لتنزيل 1 MiB وأقصر وقت وسيط للتعافي. عند فقدان 2٪ من الحزم تجاوز WireGuard مهلة 10 ثوانٍ مرة واحدة. تتداخل فترتا الثقة بنسبة 95٪ لتقدير وسيط السرعة في ULTRA وMeduzaVPN عند هذا المستوى، لذا لم يثبت تفوق ثابت لأحدهما على الآخر. أجرينا هذا الاختبار في مختبرنا باستخدام عمليات نقل قصيرة. قد تختلف النتائج على شبكات الهاتف أو عند تبديل شبكة Wi-Fi أو أثناء التنزيلات الطويلة. لم نقس السرعة القصوى. [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)

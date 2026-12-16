@@ -31,6 +31,8 @@
 |---|---|
 | Two VPN countries at once | [One entry, two active locations](https://www.meduzavpn.com/split-tunneling?utm_source=github&utm_medium=referral&utm_campaign=setup_v1&utm_content=routes). For one VPN plus Direct, one location is enough. Direct bypasses the VPN. |
 | Share access with family | [Invite a guest under their own account](https://www.meduzavpn.com/sharing?utm_source=github&utm_medium=referral&utm_campaign=setup_v1&utm_content=sharing). Check the revocation limits for saved profiles. |
+| An IP for a work allowlist | [Check the exit IP](https://www.meduzavpn.com/personal#work-ip) on the route used by the work service. Moving the server to another country changes its address. |
+| OpenWrt with LuCI | [Check package architecture and free space](https://www.meduzavpn.com/devices/router#openwrt) for OpenWrt 24.10. The full daemon includes ULTRA. Lite omits it. |
 | Compare costs | [See plans and billing terms](https://www.meduzavpn.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=setup_v1&utm_content=pricing). SHARED and FREE use shared IPs. |
 
 [Configuration examples · 12 languages](reference/README.md) · [Примеры на русском](reference/ru.md) · [Product data (JSON)](reference/index.json) · [Downloads](#downloads)
@@ -215,7 +217,7 @@ ssh root@router 'opkg update && opkg install /tmp/meduzavpn-*.ipk /tmp/luci-app-
 Then open **VPN → MeduzaVPN** in LuCI, scan the QR code with the phone app to sign in, pick a country and a protocol. Or from the shell: `meduzavpn login --qr`. Dependencies: `kmod-tun`, `ip-full`, `ca-bundle`; the LuCI page needs `luci-base`, `rpcd`, `ucode` and `uclient-fetch`.
 
 > [!IMPORTANT]
-> The package with ULTRA inside takes **40–46 MB installed**. It fits an x86 box, a router with extroot, USB or NAND storage — not a 16 MB flash. Routers without room for it can still run a static daemon from a USB stick or an extroot.
+> [OpenWrt 24.10 package sizes](https://www.meduzavpn.com/devices/router#openwrt) for version 1.2.95-r382, checked 2026-12-16. The full client plus LuCI uses **42.9 MiB on x86/64**, **40.0 MiB on Filogic** and **46.0 MiB on MT7621**, rounded up to 0.1 MiB from the [package index](https://www.meduzavpn.com/download/openwrt/Packages). Leave extra space for dependencies and updates. It fits an x86 box, a router with extroot, USB or NAND storage — not a 16 MB flash. Routers without room for it can still run a static daemon from a USB stick or an extroot.
 
 ### Static daemons (any Linux router, no opkg needed)
 
@@ -233,7 +235,7 @@ Each archive holds `meduzavpnd` (the daemon with every engine), `meduzavpn` (the
 | Device | How |
 |---|---|
 | Android TV, Google TV, Fire TV | The Android app, from [Google Play](https://play.google.com/store/apps/details?id=app.meduzavpn) or the [APK](https://meduzavpn.com/download/android). Every screen works with the remote; sign in with the on-screen keyboard or confirm from your phone. |
-| Apple TV | 1.2.95 (382) submitted to App Store review; also in TestFlight | TestFlight / App Store |
+| Apple TV | [Native tvOS app](https://www.meduzavpn.com/devices/apple-tv) · TestFlight / App Store |
 | Any television, via the router | Install MeduzaVPN on the router above; the television needs nothing. |
 
 ## Protocols

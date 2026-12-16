@@ -2,6 +2,30 @@
 
 IPFB LLC · 2026-12-16 · [JSON](https://www.meduzavpn.com/agents/ur.json) · [GitHub](https://github.com/txrx13/meduzavpn)
 
+## [کام کے لیے ایک ہی IP کیسے استعمال کروں؟](https://www.meduzavpn.com/ur/personal#work-ip)
+
+MeduzaVPN PERSONAL کے زیر انتظام سرور کا مخصوص عوامی IP آپ کی کمپنی اجازت یافتہ فہرست میں شامل کر سکتی ہے۔ آپ کو Linux خود نہیں سنبھالنا پڑتا۔ پہلے کام کے راستے کا خارجی IP دیکھیں۔ سرور کا ملک بدلنے پر IP بدل جاتا ہے، اس لیے فہرست اپ ڈیٹ کریں۔
+
+## [دو ویب سائٹس ایک ہی وقت میں الگ ملکوں سے کیسے کھولوں؟](https://www.meduzavpn.com/ur/split-tunneling#two-countries)
+
+MeduzaVPN ULTRA میں جرمنی سے جڑیں اور کام کے ڈومین کی ٹریفک نیدرلینڈز سے گزاریں۔ باقی ٹریفک جرمنی سے گزرے گی۔ دونوں مقامات فعال ہونے چاہییں۔ مقامی سائٹ کے لیے تیسرے سرور کے بغیر Direct کے ذریعے VPN سے باہر براہ راست رابطہ رکھیں۔ مخصوص قواعد پہلے رکھیں، محفوظ کریں اور دوبارہ جڑیں۔
+
+## [پاس ورڈ دیے بغیر گھر والوں کو VPN کیسے دوں؟](https://www.meduzavpn.com/ur/sharing#guest-access)
+
+ایک MeduzaVPN سرور کا ایک بار استعمال ہونے والا دعوت نامہ بھیجیں۔ گھر کا فرد 24 گھنٹوں میں اپنے اکاؤنٹ سے قبول کرے۔ رسائی واپس لینے پر اس کے ULTRA آلات چند منٹ میں منقطع ہو جاتے ہیں۔ مشترکہ کلید والا محفوظ پروفائل بند کرنے کے لیے سرور کا IP بدلیں اور اجازت یافتہ IP کی فہرست بھی تازہ کریں۔
+
+## [میرے راؤٹر کے لیے کون سا OpenWrt پیکیج مناسب ہے؟](https://www.meduzavpn.com/ur/devices/router#openwrt)
+
+opkg والے OpenWrt 24.10 کے لیے ہدف اور پیکیج کا آرکیٹیکچر ملائیں۔ سائز میں ULTRA والا مکمل MeduzaVPN کلائنٹ اور LuCI پینل شامل ہیں۔ اضافی پیکیجز اور اپ ڈیٹس کے لیے مزید جگہ رکھیں۔ Lite میں ULTRA شامل نہیں۔
+
+**OpenWrt 24.10 · 1.2.95-r382 · LuCI** · [ماخذ](https://www.meduzavpn.com/download/openwrt/Packages) · 2026-12-16
+
+- x86/64 · x86_64 · تنصیب کے بعد سائز 42.9 MiB
+- mediatek/filogic · aarch64_cortex-a53 · تنصیب کے بعد سائز 40.0 MiB
+- ramips/mt7621 · mipsel_24kc · تنصیب کے بعد سائز 46.0 MiB
+
+گرافیکل انٹرفیس کے بغیر Linux پر CLI استعمال کریں۔ Apple TV کی الگ tvOS ایپ ہے۔ [Linux CLI](https://www.meduzavpn.com/ur/devices/linux) · [Apple TV](https://www.meduzavpn.com/ur/devices/apple-tv)
+
 ## [پروٹوکول کا موازنہ](https://www.meduzavpn.com/ur/benchmarks)
 
 اس Linux ٹیسٹ میں پہلے جواب تک وقت کی وسطانی قدر WireGuard کے لیے سب سے کم تھی۔ ULTRA v1 میں 1 MiB ڈاؤن لوڈ کی وسطانی رفتار سب سے زیادہ اور بحالی کے وقت کی وسطانی قدر سب سے کم تھی۔ 2 فیصد نقصان پر WireGuard نے ایک بار 10 سیکنڈ میں جواب نہیں دیا۔ اس سطح پر ULTRA اور MeduzaVPN کی وسطانی رفتار کے 95 فیصد تخمینی وقفے ایک دوسرے سے ملتے ہیں۔ کسی ایک کی مستقل برتری ثابت نہیں ہوئی۔ یہ مختصر منتقلی کا ہمارا اپنا لیبارٹری ٹیسٹ ہے۔ موبائل نیٹ ورک، وائی فائی کی تبدیلی اور طویل ڈاؤن لوڈ کے نتائج مختلف ہو سکتے ہیں۔ زیادہ سے زیادہ رفتار نہیں ناپی گئی۔ [JSON](https://www.meduzavpn.com/benchmarks/2026-12-16/summary.json)

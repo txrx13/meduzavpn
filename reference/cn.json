@@ -23,6 +23,80 @@
     "key": "months",
     "note": "整个周期的基础价格，未计折扣。优惠和节点可用性以结算页面为准。"
   },
+  "practical_answers": [
+    {
+      "id": "ip",
+      "question": "如何为办公系统保留一个专用 IP？",
+      "answer": "使用 MeduzaVPN PERSONAL 时，管理员可以将托管 VPN 服务器的专用公网 IP 加入白名单。您无需自行维护 Linux。请先确认工作流量实际使用的出口 IP。将服务器迁移到其他国家后，IP 会改变，需要更新白名单。",
+      "url": "https://www.meduzavpn.com/cn/personal#work-ip"
+    },
+    {
+      "id": "routes",
+      "question": "如何让两个网站同时看到不同国家的 IP？",
+      "answer": "在 MeduzaVPN ULTRA 中连接德国，将工作域名的流量经荷兰出口发送，其余流量默认走德国。两个节点都必须处于启用状态。本地网站可通过 Direct 直连，无需第三台服务器。将具体规则排在前面，保存后重新连接。",
+      "url": "https://www.meduzavpn.com/cn/split-tunneling#two-countries"
+    },
+    {
+      "id": "guest",
+      "question": "如何与家人共享 VPN 而无需提供密码？",
+      "answer": "为一台 MeduzaVPN 服务器发送一次性邀请。家人须在 24 小时内用自己的账号接受。撤销后，访客的 ULTRA 设备将在几分钟内断开。如果访客保存了使用共享密钥的配置，请更改服务器 IP 使其失效，并更新 IP 白名单。",
+      "url": "https://www.meduzavpn.com/cn/sharing#guest-access"
+    },
+    {
+      "id": "router",
+      "question": "我的路由器适合哪个 OpenWrt 软件包？",
+      "answer": "对于使用 opkg 的 OpenWrt 24.10，请核对目标平台和软件包架构。下方大小包含支持 ULTRA 的完整版 MeduzaVPN 客户端和 LuCI 面板。依赖项和升级还需额外空间。Lite 版不支持 ULTRA。",
+      "url": "https://www.meduzavpn.com/cn/devices/router#openwrt"
+    }
+  ],
+  "openwrt": {
+    "version": "1.2.95-r382",
+    "checked": "2026-12-16",
+    "firmware": "24.10",
+    "format": "ipk",
+    "source": "https://www.meduzavpn.com/download/openwrt/Packages",
+    "luci": {
+      "filename": "luci-app-meduzavpn.ipk",
+      "arch": "all",
+      "installed_bytes": 81920,
+      "download_bytes": 23908,
+      "sha256": "6beba310db071df2e7619ff8a4bf90e98b116dd66e3f99ff39f6fceb475f1de5"
+    },
+    "targets": [
+      {
+        "filename": "meduzavpn-x86-64.ipk",
+        "arch": "x86_64",
+        "installed_bytes": 44840960,
+        "download_bytes": 16949290,
+        "sha256": "77e17b54b3cbe0f31d69e9cd05b213d007c6ab36de8ecb2690f1fb8f8d9da0cd",
+        "target": "x86/64",
+        "with_luci_bytes": 44922880
+      },
+      {
+        "filename": "meduzavpn-mediatek-filogic.ipk",
+        "arch": "aarch64_cortex-a53",
+        "installed_bytes": 41850880,
+        "download_bytes": 15294214,
+        "sha256": "f1f243d64605cfc1dc5594e06e1423235e98ac3533a990c47b96a57908f467fc",
+        "target": "mediatek/filogic",
+        "with_luci_bytes": 41932800
+      },
+      {
+        "filename": "meduzavpn-ramips-mt7621.ipk",
+        "arch": "mipsel_24kc",
+        "installed_bytes": 48076800,
+        "download_bytes": 15184555,
+        "sha256": "817327c9ca027dd3bb076bb53f1befacec230118e714d70ad3bd902dd9c7c8cd",
+        "target": "ramips/mt7621",
+        "with_luci_bytes": 48158720
+      }
+    ]
+  },
+  "clients": {
+    "summary": "无图形界面的 Linux 可使用 CLI。Apple TV 有独立的 tvOS 应用。",
+    "linux_cli": "https://www.meduzavpn.com/cn/devices/linux",
+    "apple_tv": "https://www.meduzavpn.com/cn/devices/apple-tv"
+  },
   "locations": "https://www.meduzavpn.com/cn/servers",
   "downloads": "https://www.meduzavpn.com/cn/download",
   "plans": [
