@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://meduzavpn.com"><img alt="meduzavpn.com" src="https://img.shields.io/badge/meduzavpn.com-C37BD9?style=for-the-badge&labelColor=0A0E19"></a>
-  <a href="#downloads"><img alt="Release 1.2.95 (382)" src="https://img.shields.io/badge/release-1.2.95%20(382)-8199D6?style=for-the-badge&labelColor=0A0E19"></a>
+  <a href="#downloads"><img alt="Release 1.2.98 (385)" src="https://img.shields.io/badge/release-1.2.98%20(385)-8199D6?style=for-the-badge&labelColor=0A0E19"></a>
   <a href="#downloads"><img alt="Downloads" src="https://img.shields.io/badge/downloads-apps%20%26%20CLI-5A7AB7?style=for-the-badge&labelColor=0A0E19"></a>
   <img alt="No source" src="https://img.shields.io/badge/builds%20only-no%20source-8199D6?style=for-the-badge&labelColor=0A0E19">
 </p>
@@ -41,25 +41,28 @@
 
 In this Linux test, WireGuard had the shortest median time to first reply. ULTRA v1 had the highest median speed for a 1 MiB download and the shortest median recovery time. At 2% loss, one WireGuard attempt exceeded the 10 s first-reply limit. The 95% intervals for median download speed overlap for ULTRA and MeduzaVPN at this loss level. A consistent lead between them remains uncertain. This first-party lab test covers short transfers. Mobile networks, changing Wi-Fi, peak speeds and long downloads can give different results.
 
-## Current release: [MeduzaVPN 1.2.95 (382)](releases/1.2.95-382.md)
+## Current release: [MeduzaVPN 1.2.98 (385)](releases/1.2.98-385.md)
 
-**Build 382 (`1.2.95`) is live across every direct download, signed APT/DNF Linux repository, OpenWrt feed, and GitHub Release: Android (website APK), Windows (installer and CLI), macOS (direct DMG and CLI), Linux (packages, archives, apt/dnf) and routers/OpenWrt.** Build 382 is also live in TestFlight and submitted for review on Google Play and on the App Store for iPhone/iPad, Mac, and Apple TV (`1.2.94` is live on Google Play, the iOS App Store, and the Mac App Store).
+**Build 385 (`1.2.98`) is live across every direct download, signed APT/DNF Linux repository, OpenWrt feed, and GitHub Release: Android (website APK), Windows (installer and CLI), macOS (direct DMG and CLI), Linux (packages, archives, apt/dnf) and routers/OpenWrt.** Store builds for iPhone, iPad, Mac, and Apple TV (`1.2.98 / 385`) are submitted to App Store Review (`WAITING_FOR_REVIEW`; `1.2.97 / 384` is live). Android `1.2.98 (385)` is committed to the Google Play `production` track.
 
 ### What changed
 
-- **Holiday annual checkout campaigns (`NY35` & `2IPNY`) and multi-VPN cart pricing.** Gateway and web checkout support the Winter & New Year annual promo window (`NY35` 35% off on 3, 6, and 12-month plans; `2IPNY` 40% off on 2ip partner annual offers), 3-VPN Family Pack bundles, Winter Gift cards, and step-down annual renewal offers with minimum-term validation.
-- **Sticky regional gateway checkout while connected to VPN.** Preserves confirmed regional gateway checkout routing (`RU` / `IR` SBP, T-Pay, SberPay, and card gateways) across background catalog refreshes even when connected through a foreign VPN exit location, with clean isolation across account switches.
-- **In-app subscription upgrade banner and cleaner layout spacing.** Adds an adaptive annual upgrade banner with live savings preview and eliminates overlapping floating banners and cards on compact mobile and desktop screens.
-- **Resilient token refresh and clean sign-out rotation.** Synchronizes concurrent authenticated API requests during access-token rotation without delaying anonymous catalog reads or interrupting account sign-out diagnostics.
-- **ULTRA direct route recovery, paired-route Autofix, and connection telemetry.** Refines ULTRA carrier keepalive, paired-route Autofix fallback, and connection speed-check timing across desktop, mobile, TV, and router platforms.
-- **Full desktop, mobile, TV, Linux repository, router, and OpenWrt refresh.** Signed APT and DNF Linux repositories, standalone Linux archives, the macOS DMG and universal CLI, Windows installer and CLI, Android APK, router tarballs (`arm`, `arm64`, `mips`, `mipsle`), and OpenWrt/LuCI packages (`luci-app-meduzavpn`) are all built and signed from canonical revision `63c9b64900b8`. The Apple TV app is updated.
+- **Steadier guest trial retries and faster local recovery.** Retries transient `network_changed` (800 ms) and `tunnel_start` `busy`/`OPERATION_BUSY` states (up to 2×, 1.2 s) inside the trial tunnel start path without blacklisting healthy servers, and retries App Attest `key_unknown` once on iOS.
+- **Android first-connect reliability and 15 s start cap.** Defers VPN `startForegroundService` until after the permission dialog completes and caps the trial bridge start timeout at 15 s instead of 40 s.
+- **macOS App Store DeviceCheck fallback.** Falls back to account + `machine_id` when DeviceCheck is unavailable in macOS App Store builds.
+- **TCP :443 probe fallback, bounded SSH pacing, and first-try auto ULTRA port.** Keeps an 800 ms SSH banner read window with bounded probe concurrency, adds TCP :443 fallback probing, chooses dynamic ULTRA ports on the first try, and rescues single-route selection when a foreign exit is reachable.
+- **Repeat Turn On profile recovery & Hybrid features grant.** Recovers a missing profile on Turn On via IPv6 `switchRoute` and `lastConnect` fallback, and passes optional signed Hybrid features grants through trial tunnel start.
+- **Cleaner connection telemetry.** Stops labeling graceful `carrier_rehome` transitions as `stall` when no actual stall occurred.
+- **Full desktop, mobile, TV, Linux repository, router, and OpenWrt refresh.** Signed APT and DNF Linux repositories, standalone Linux archives, the macOS Developer ID DMG and notarized universal CLI, Authenticode-signed Windows installer and CLI, Android APK, router tarballs (`arm`, `arm64`, `mips`, `mipsle`), and OpenWrt/LuCI packages (`luci-app-meduzavpn` `1.2.98-r385`) are all built and signed from canonical revision `852fa4b0e0f3`. Apple TV is rebuilt and updated.
 
-[Windows download](https://meduzavpn.com/download/windows) · [Android APK](https://meduzavpn.com/download/android) · [macOS DMG](https://meduzavpn.com/download/macos) · [All downloads](#downloads) · [Release notes, source revision and checksums](releases/1.2.95-382.md)
+[Windows download](https://meduzavpn.com/download/windows) · [Android APK](https://meduzavpn.com/download/android) · [macOS DMG](https://meduzavpn.com/download/macos) · [All downloads](#downloads) · [Release notes, source revision and checksums](releases/1.2.98-385.md)
 
 Earlier releases:
 
 | Release | Highlights |
 |---|---|
+| **[384 — faster reconnects, Hybrid ULTRA rollout, shared key rotation, and stability diagnostics](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.97-384)** | All direct downloads from one revision. Faster cold starts and reconnects with cached profiles, hedged slow starts, shorter reconnect waits, bounded token refreshes, improved ULTRA key rotation after revoked keys in shared enrollments, tunnel stability diagnostics, and Hybrid ULTRA rollout. |
+| **[382 — holiday annual campaigns, sticky regional checkout over VPN, annual savings preview, and token refresh hardening](releases/1.2.95-382.md)** | All direct downloads from one revision. `NY35` and `2IPNY` annual promo support, 3-VPN Family Pack bundles, sticky regional gateway checkout while connected over VPN, adaptive annual upgrade banner, and synchronized token refresh. |
 | **[381 — annual gateway checkout defaults, regional T-Pay & PayPal ordering, web order continuation, and sealed service cache](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.94-381)** | All direct downloads from one revision. Server-driven 12-month default plan selection and automatic promo seeding, regional T-Pay and PayPal payment ordering, one-tap web order continuation when store billing is unavailable, cryptographically sealed local service cache (`CacheSealer`), and macOS Connect On Demand tray stability. |
 | **[380 — signed dynamic mirror domain configuration, meduzacr.com checkout & link support, renewal promo preservation, and ULTRA split-routing FakeIP DNS](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.93-380)** | All direct downloads from one revision. Cryptographically signed dynamic domain configuration with meduzacr.com support, renewal deeplink term and promo code preservation, explicit local_dns FakeIP synthesis with split routing in ULTRA, and refined Autofix paired-route lookup. |
 | **[379 — Windows ULTRA physical socket & DNS resolution, Android Play update APK fallback & Quick Settings tile fix, FREE cross-city fallback, and animated MIA Orbit avatar](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.92-379)** | All direct downloads from one revision. Windows ULTRA physical IPv4 socket binding and UDP/localNet DNS resolution, Android direct APK update fallback and Quick Settings tile coexistence, FREE cross-city fallback and expired lease reallocation, per-platform app route presets, multi-endpoint Happy-Eyeballs connection racing, and 30 FPS animated MIA Orbit avatar. |
@@ -122,7 +125,7 @@ Earlier releases:
 | **[173 — Edit presets and keep your location](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.24-173)** | Edit preset names, networks and domains without rebuilding routes. Saving routing settings reconnects an affected active VPN and preserves the selected location. Updated macOS TestFlight packaging and shared data access for VPN extensions. |
 | **[172 — Location Split tunneling](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.24-172)** | One entry VPN, country and region presets, custom networks and domains, VPN/Direct destinations and an OTHERS fallback. ULTRA tunnels between your servers. Improved Devices spacing and Linux GUI runtime dependencies. |
 
-**Release channels:** every direct download (Android APK, Windows installer and CLI, macOS DMG and CLI, Linux direct and apt/dnf, routers and OpenWrt) is **1.2.95 (382)**. App Store, TestFlight, and Google Play have independent review and rollout schedules (`1.2.94 (381)` live on Google Play, iOS App Store, and Mac App Store; `1.2.95 (382)` live in TestFlight and submitted to Google Play and iOS/macOS/tvOS App Store review). See [release 382](releases/1.2.95-382.md) for the scope, verification results and limits.
+**Release channels:** every direct download (Android APK, Windows installer and CLI, macOS DMG and CLI, Linux direct and apt/dnf, routers and OpenWrt) is **1.2.98 (385)**. App Store and Google Play have independent review and rollout schedules (`1.2.97 (384)` live on iOS, macOS, and Apple TV App Stores; `1.2.98 (385)` in App Store Review for iOS/macOS/tvOS and committed to Google Play `production`). See [release 385](releases/1.2.98-385.md) for the scope, verification results and limits.
 
 ## Split tunneling, per location
 
@@ -235,7 +238,7 @@ Each archive holds `meduzavpnd` (the daemon with every engine), `meduzavpn` (the
 | Device | How |
 |---|---|
 | Android TV, Google TV, Fire TV | The Android app, from [Google Play](https://play.google.com/store/apps/details?id=app.meduzavpn) or the [APK](https://meduzavpn.com/download/android). Every screen works with the remote; sign in with the on-screen keyboard or confirm from your phone. |
-| Apple TV | [Native tvOS app](https://www.meduzavpn.com/devices/apple-tv) · TestFlight / App Store |
+| Apple TV | 1.2.97 (384) live · 1.2.98 (385) submitted to App Store review |
 | Any television, via the router | Install MeduzaVPN on the router above; the television needs nothing. |
 
 ## Protocols
@@ -252,7 +255,7 @@ ULTRA's graphical client integration is available on **iOS, Android, macOS and, 
 
 ### Install from our apt / dnf repository (recommended)
 
-**Repository snapshot checked 13 December 2026: 1.2.95-382.** The GUI is available for x86-64; the CLI and service are available for x86-64 and ARM64. Both apt/dnf repositories and [direct packages](#downloads) are current.
+**Repository snapshot checked 29 December 2026: 1.2.98-385.** The GUI is available for x86-64; the CLI and service are available for x86-64 and ARM64. Both apt/dnf repositories and [direct packages](#downloads) are current.
 
 The apt/dnf repositories resolve dependencies and integrate with system updates. Repository metadata is signed; RPM packages are also signed individually. Install the signing key before adding a repository.
 
@@ -327,32 +330,32 @@ source code**.
 
 Everything below is also on **[meduzavpn.com](https://meduzavpn.com)**.
 
-**Channel status checked 13 December 2026:** Direct website downloads, signed APT/DNF Linux repositories, OpenWrt feeds, and GitHub Releases serve **1.2.95 (382)**; iOS, macOS, and Apple TV **1.2.95 (382)** are live in TestFlight and submitted for App Store review (`1.2.94` live on the iOS App Store and Mac App Store); Android **1.2.95 (382)** is live via direct APK and submitted to Google Play production review (`1.2.94 (381)` live on Google Play).
+**Channel status checked 29 December 2026:** Direct website downloads, signed APT/DNF Linux repositories, OpenWrt feeds, and GitHub Releases serve **1.2.98 (385)**; iOS, macOS, and Apple TV **1.2.98 (385)** are submitted to App Store Review (`WAITING_FOR_REVIEW`; `1.2.97 (384)` live); Android **1.2.98 (385)** is live via direct APK and committed to the Google Play `production` track.
 
 ### Applications and testing
 
 | Platform / channel | Current release | Download |
 |---|---|---|
-| iOS public store | 1.2.94 (381) live · 1.2.95 (382) in App Store review | [App Store](https://apps.apple.com/us/app/meduzavpn/id6755959724) |
-| macOS public store | 1.2.94 (381) live · 1.2.95 (382) via direct DMG & CLI and in Mac App Store review | [Mac App Store](https://apps.apple.com/app/meduzavpn/id6755959724) |
+| iOS public store | 1.2.97 (384) live · 1.2.98 (385) in App Store review | [App Store](https://apps.apple.com/us/app/meduzavpn/id6755959724) |
+| macOS public store | 1.2.97 (384) live · 1.2.98 (385) via direct DMG & CLI and in Mac App Store review | [Mac App Store](https://apps.apple.com/app/meduzavpn/id6755959724) |
 | iOS beta | 1.2.95 (382), available in TestFlight | App Store / direct download |
 | macOS beta | 1.2.95 (382), available in TestFlight and direct DMG & CLI | App Store / direct download |
-| Android public store | 1.2.94 (381) live · 1.2.95 (382) in Google Play review & live via direct APK | [Google Play](https://play.google.com/store/apps/details?id=app.meduzavpn) |
+| Android public store | 1.2.98 (385) committed to production & live via direct APK | [Google Play](https://play.google.com/store/apps/details?id=app.meduzavpn) |
 | Apple TV | 1.2.95 (382) submitted to App Store review; also in TestFlight | TestFlight / App Store |
-| macOS direct installer | 1.2.95 (382) | [Signed, notarized DMG](https://meduzavpn.com/download/macos) |
-| Android direct installer | 1.2.95 (382); also Android TV and Fire TV | [Release-signed APK](https://meduzavpn.com/download/android) |
-| Windows graphical app | 1.2.95 (382) | [Windows installer](https://meduzavpn.com/download/windows) |
-| Linux graphical app | 1.2.95-382, x86-64 | [DEB](https://meduzavpn.com/download/linux-desktop-deb) · [RPM](https://meduzavpn.com/download/linux-desktop-rpm) |
+| macOS direct installer | 1.2.98 (385) | [Signed, notarized DMG](https://meduzavpn.com/download/macos) |
+| Android direct installer | 1.2.98 (385); also Android TV and Fire TV | [Release-signed APK](https://meduzavpn.com/download/android) |
+| Windows graphical app | 1.2.98 (385) | [Windows installer](https://meduzavpn.com/download/windows) |
+| Linux graphical app | 1.2.98-385, x86-64 | [DEB](https://meduzavpn.com/download/linux-desktop-deb) · [RPM](https://meduzavpn.com/download/linux-desktop-rpm) |
 
 ### Command line and Linux service
 
 | Platform | Current release | Download |
 |---|---|---|
-| Linux CLI + daemon | 1.2.95-382 | [DEB](https://meduzavpn.com/download/linux-deb) · [RPM](https://meduzavpn.com/download/linux-rpm) · [tar.gz](https://meduzavpn.com/download/linux-tar) |
-| macOS CLI | 1.2.95-382 | [Universal archive](https://meduzavpn.com/download/cli-macos) |
-| Windows CLI | 1.2.95-382 | [Windows archive](https://meduzavpn.com/download/cli-windows) |
+| Linux CLI + daemon | 1.2.98-385 | [DEB](https://meduzavpn.com/download/linux-deb) · [RPM](https://meduzavpn.com/download/linux-rpm) · [tar.gz](https://meduzavpn.com/download/linux-tar) |
+| macOS CLI | 1.2.98-385 | [Universal archive](https://meduzavpn.com/download/cli-macos) |
+| Windows CLI | 1.2.98-385 | [Windows archive](https://meduzavpn.com/download/cli-windows) |
 
-Versioned files and signed SHA-256 checksums are listed in the [release manifest](https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/release.json). Downloads are hosted in DigitalOcean Spaces. Website download links stay stable between releases.
+Versioned files and signed SHA-256 checksums are listed in the [release manifest](https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.98-385/release.json). Downloads are hosted in DigitalOcean Spaces. Website download links stay stable between releases.
 
 > [!IMPORTANT]
 > The Linux graphical `meduzavpn-desktop` package is standalone and includes its daemon. Install it on a desktop, or choose `meduzavpn` for a headless CLI/service installation.
@@ -384,7 +387,7 @@ interface on in the app's settings first.
 
 ## Verifying what you downloaded
 
-The [release manifest](https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/release.json) records each installer, CLI and router package with its source revision, size and SHA-256 digest. Verify the signed checksum file before checking a download:
+The [release manifest](https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.98-385/release.json) records each installer, CLI and router package with its source revision, size and SHA-256 digest. Verify the signed checksum file before checking a download:
 
 ```bash
 curl -fsSL https://meduzavpn-builds.fra1.digitaloceanspaces.com/repo/meduzavpn-archive-keyring.asc | gpg --import
