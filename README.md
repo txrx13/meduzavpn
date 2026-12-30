@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://meduzavpn.com"><img alt="meduzavpn.com" src="https://img.shields.io/badge/meduzavpn.com-C37BD9?style=for-the-badge&labelColor=0A0E19"></a>
-  <a href="#downloads"><img alt="Release 1.2.98 (385)" src="https://img.shields.io/badge/release-1.2.98%20(385)-8199D6?style=for-the-badge&labelColor=0A0E19"></a>
+  <a href="#downloads"><img alt="Release 1.2.99 (386)" src="https://img.shields.io/badge/release-1.2.99%20(386)-8199D6?style=for-the-badge&labelColor=0A0E19"></a>
   <a href="#downloads"><img alt="Downloads" src="https://img.shields.io/badge/downloads-apps%20%26%20CLI-5A7AB7?style=for-the-badge&labelColor=0A0E19"></a>
   <img alt="No source" src="https://img.shields.io/badge/builds%20only-no%20source-8199D6?style=for-the-badge&labelColor=0A0E19">
 </p>
@@ -41,26 +41,26 @@
 
 In this Linux test, WireGuard had the shortest median time to first reply. ULTRA v1 had the highest median speed for a 1 MiB download and the shortest median recovery time. At 2% loss, one WireGuard attempt exceeded the 10 s first-reply limit. The 95% intervals for median download speed overlap for ULTRA and MeduzaVPN at this loss level. A consistent lead between them remains uncertain. This first-party lab test covers short transfers. Mobile networks, changing Wi-Fi, peak speeds and long downloads can give different results.
 
-## Current release: [MeduzaVPN 1.2.98 (385)](releases/1.2.98-385.md)
+## Current release: [MeduzaVPN 1.2.99 (386)](releases/1.2.99-386.md)
 
-**Build 385 (`1.2.98`) is live across every direct download, signed APT/DNF Linux repository, OpenWrt feed, and GitHub Release: Android (website APK), Windows (installer and CLI), macOS (direct DMG and CLI), Linux (packages, archives, apt/dnf) and routers/OpenWrt.** Store builds for iPhone, iPad, Mac, and Apple TV (`1.2.98 / 385`) are submitted to App Store Review (`WAITING_FOR_REVIEW`; `1.2.97 / 384` is live). Android `1.2.98 (385)` is committed to the Google Play `production` track.
+**Build 386 (`1.2.99`) is live across every direct download, signed APT/DNF Linux repository, OpenWrt feed, and GitHub Release: Android (website APK), Windows (installer and CLI), macOS (direct DMG and CLI), Linux (packages, archives, apt/dnf) and routers/OpenWrt.** App Store builds for **iPhone/iPad (`22a0bcf8`)**, **Mac App Store (`b944a20b`)**, and **Apple TV (`16f9fd80`)** are submitted for review (`WAITING_FOR_REVIEW`), and **Google Play `production` (`versionCode 386`, 14 locales)** is published (`completed`).
 
 ### What changed
 
-- **Steadier guest trial retries and faster local recovery.** Retries transient `network_changed` (800 ms) and `tunnel_start` `busy`/`OPERATION_BUSY` states (up to 2×, 1.2 s) inside the trial tunnel start path without blacklisting healthy servers, and retries App Attest `key_unknown` once on iOS.
-- **Android first-connect reliability and 15 s start cap.** Defers VPN `startForegroundService` until after the permission dialog completes and caps the trial bridge start timeout at 15 s instead of 40 s.
-- **macOS App Store DeviceCheck fallback.** Falls back to account + `machine_id` when DeviceCheck is unavailable in macOS App Store builds.
-- **TCP :443 probe fallback, bounded SSH pacing, and first-try auto ULTRA port.** Keeps an 800 ms SSH banner read window with bounded probe concurrency, adds TCP :443 fallback probing, chooses dynamic ULTRA ports on the first try, and rescues single-route selection when a foreign exit is reachable.
-- **Repeat Turn On profile recovery & Hybrid features grant.** Recovers a missing profile on Turn On via IPv6 `switchRoute` and `lastConnect` fallback, and passes optional signed Hybrid features grants through trial tunnel start.
-- **Cleaner connection telemetry.** Stops labeling graceful `carrier_rehome` transitions as `stall` when no actual stall occurred.
-- **Full desktop, mobile, TV, Linux repository, router, and OpenWrt refresh.** Signed APT and DNF Linux repositories, standalone Linux archives, the macOS Developer ID DMG and notarized universal CLI, Authenticode-signed Windows installer and CLI, Android APK, router tarballs (`arm`, `arm64`, `mips`, `mipsle`), and OpenWrt/LuCI packages (`luci-app-meduzavpn` `1.2.98-r385`) are all built and signed from canonical revision `852fa4b0e0f3`. Apple TV is rebuilt and updated.
+- **Smoother macOS updates without respawn storms.** Handles `NEProviderStopReason.appUpdate` with a 15 s grace window (without setting `user_stopped` or disabling On Demand) and adds sliding 60 s restart pacing (`3 s → 6 s → 9 s`) to avoid fast-fail flicker during `installcoordinationd` updates.
+- **Self-renewed ULTRA profile and grant sync.** Syncs renewed profiles and optional feature grants back into `NETunnelProviderProtocol` preferences on Apple platforms so restarted extensions stay current.
+- **Fewer redundant `loadAllFromPreferences()` calls.** Extends the found `statusManagerCache` TTL (`10 s → 300 s`), coalesces read-only manager checks, fixes `NopayTunnelBridge.clearOnDemandOnTest()`, and merges duplicate `UltraVpnBridge` `deinit` cleanup.
+- **Cleaner `ultra_renew_failed` telemetry.** Adds `isBenignSupersededError` so harmless `ULTRA_STATUS_SUPERSEDED` cancellations and superseded request/account switches no longer masquerade as renewal failures while real prepare/network errors remain loud.
+- **All 1.2.98 guest trial & connection fixes included.** Carries forward fast `network_changed` / `busy` retries, App Attest `key_unknown` renewal, macOS Store DeviceCheck fallback, 15 s Android start cap, TCP :443 probe fallback, and `carrier_rehome` telemetry fixes.
+- **Full desktop, mobile, TV, Linux repository, router, and OpenWrt refresh.** Signed APT and DNF Linux repositories, standalone Linux archives, notarized macOS Developer ID DMG and universal CLI, Authenticode-signed Windows installer and CLI, Android APK/AAB, router tarballs (`arm`, `arm64`, `mips`, `mipsle`), and OpenWrt/LuCI (`luci-app-meduzavpn` `1.2.99-r386`) are all built and signed from `6af1a3682423`.
 
-[Windows download](https://meduzavpn.com/download/windows) · [Android APK](https://meduzavpn.com/download/android) · [macOS DMG](https://meduzavpn.com/download/macos) · [All downloads](#downloads) · [Release notes, source revision and checksums](releases/1.2.98-385.md)
+[Windows download](https://meduzavpn.com/download/windows) · [Android APK](https://meduzavpn.com/download/android) · [macOS DMG](https://meduzavpn.com/download/macos) · [All downloads](#downloads) · [Release notes, source revision and checksums](releases/1.2.99-386.md)
 
 Earlier releases:
 
 | Release | Highlights |
 |---|---|
+| **[385 — steadier guest trials, faster retries, and cleaner telemetry](releases/1.2.98-385.md)** | All direct downloads from one revision. Fast `network_changed` / `busy` retries, iOS App Attest `key_unknown` renewal, macOS Store DeviceCheck fallback, Android 15 s start cap, TCP :443 fallback, and `carrier_rehome` telemetry fix. |
 | **[384 — faster reconnects, Hybrid ULTRA rollout, shared key rotation, and stability diagnostics](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.97-384)** | All direct downloads from one revision. Faster cold starts and reconnects with cached profiles, hedged slow starts, shorter reconnect waits, bounded token refreshes, improved ULTRA key rotation after revoked keys in shared enrollments, tunnel stability diagnostics, and Hybrid ULTRA rollout. |
 | **[382 — holiday annual campaigns, sticky regional checkout over VPN, annual savings preview, and token refresh hardening](releases/1.2.95-382.md)** | All direct downloads from one revision. `NY35` and `2IPNY` annual promo support, 3-VPN Family Pack bundles, sticky regional gateway checkout while connected over VPN, adaptive annual upgrade banner, and synchronized token refresh. |
 | **[381 — annual gateway checkout defaults, regional T-Pay & PayPal ordering, web order continuation, and sealed service cache](https://github.com/txrx13/meduzavpn/releases/tag/v1.2.94-381)** | All direct downloads from one revision. Server-driven 12-month default plan selection and automatic promo seeding, regional T-Pay and PayPal payment ordering, one-tap web order continuation when store billing is unavailable, cryptographically sealed local service cache (`CacheSealer`), and macOS Connect On Demand tray stability. |
@@ -341,7 +341,7 @@ Everything below is also on **[meduzavpn.com](https://meduzavpn.com)**.
 | iOS beta | 1.2.95 (382), available in TestFlight | App Store / direct download |
 | macOS beta | 1.2.95 (382), available in TestFlight and direct DMG & CLI | App Store / direct download |
 | Android public store | 1.2.98 (385) committed to production & live via direct APK | [Google Play](https://play.google.com/store/apps/details?id=app.meduzavpn) |
-| Apple TV | 1.2.95 (382) submitted to App Store review; also in TestFlight | TestFlight / App Store |
+| Apple TV | 1.2.98 (385) live · 1.2.99 (386) submitted to App Store review | TestFlight / App Store |
 | macOS direct installer | 1.2.98 (385) | [Signed, notarized DMG](https://meduzavpn.com/download/macos) |
 | Android direct installer | 1.2.98 (385); also Android TV and Fire TV | [Release-signed APK](https://meduzavpn.com/download/android) |
 | Windows graphical app | 1.2.98 (385) | [Windows installer](https://meduzavpn.com/download/windows) |
@@ -391,8 +391,8 @@ The [release manifest](https://meduzavpn-builds.fra1.digitaloceanspaces.com/buil
 
 ```bash
 curl -fsSL https://meduzavpn-builds.fra1.digitaloceanspaces.com/repo/meduzavpn-archive-keyring.asc | gpg --import
-curl -fsSLO https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/SHA256SUMS
-curl -fsSLO https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.95-382/SHA256SUMS.asc
+curl -fsSLO https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.99-386/SHA256SUMS
+curl -fsSLO https://meduzavpn-builds.fra1.digitaloceanspaces.com/builds/1.2.99-386/SHA256SUMS.asc
 gpg --verify SHA256SUMS.asc SHA256SUMS
 sha256sum -c SHA256SUMS --ignore-missing
 ```
